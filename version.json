@@ -1,9 +1,9 @@
 ﻿{
-    "versionCode":  29,
-    "versionName":  "1.2.27",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.27.apk",
-    "size":  452183,
-    "md5":  "3a8a0aabcb0384a8e6daf5c02e6402a8",
+    "versionCode":  30,
+    "versionName":  "1.2.28",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.28.apk",
+    "size":  456279,
+    "md5":  "737b0cb10d2a3ad5948c1bd9cbc93250",
     "downloadReferer":  "https://github.com/",
     "force":  false,
     "changelog":  "音乐恢复正常出声：修复音乐播放页封面/唱片函数缺失导致播放入口中断、整首歌取不到地址的问题（这正是之前“所有歌听不了、音乐源像没了”的直接原因），现在点击任意歌曲都会立即取源播放；曲库同时恢复：酷我免费源搜索参数修复、网易云+酷我+聚合三路并行、单源召回放宽到 30 条，VIP/付费标记歌曲不再隐藏，点播自动跨源找免费完整版；取直链按体积预判，30 秒试听版自动排后、优先完整版；视频按你的要求优先飞飞资源：同名影片默认飞飞条目、线路列表飞飞最前，叠加首包测速+清晰度综合排序，优先流畅清晰；详情半屏改为实色底，修掉安卓 WebView 下弹层整体发虚；保留播放看门狗、播放记录、悬浮播放器 UI。"
