@@ -1,10 +1,10 @@
 ﻿{
-    "versionCode":  40,
-    "versionName":  "1.2.38",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.38.apk",
-    "size":  484951,
-    "md5":  "6e9cfbc8a7c8c854b86693acffed5185",
+    "versionCode":  41,
+    "versionName":  "1.2.39",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.39.apk",
+    "size":  493143,
+    "md5":  "f818508b925b028075e22f7f637e80d8",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.2.38 修复：①影视搜索真正并行请求全部已启用采集源，并显示命中/请求源数；②音乐搜索、取址和测速不再因单个慢源丢弃其他结果；③退出沉浸式音乐后由前台服务继续播放，主页可暂停、继续、关闭或返回音乐页；④音乐恢复播放进度，保留原队列自动续播"
+    "changelog":  "1.2.39 更新：①影视搜索按相关度排序，最匹配在前、不相关靠后；②剧集支持一键复制直链；③音乐 VIP 歌曲正常展示并标注，只过滤试听片段，短歌不再误杀；④网易云歌单链接/ID 导入同步，播放页收藏互通；⑤播放页左右滑切歌、歌词点击/滑动快进、列表下一首播放"
 }

@@ -1,10 +1,10 @@
 {
-  "version": "1.0.2",
-  "versionName": "1.0.2",
-  "url": "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Setup-1.0.2.exe",
-  "portableUrl": "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Portable-1.0.2.exe",
-  "size": 81913054,
-  "sha256": "3d6c47a3a69c8caffc8ce65df356bf951eaf3f9224c1c1fd77a60e14e40c64d6",
+  "version": "1.0.3",
+  "versionName": "1.0.3",
+  "url": "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Setup-1.0.3.exe",
+  "portableUrl": "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Portable-1.0.3.exe",
+  "size": 81916814,
+  "sha256": "e220f53826b3d109d35dbd8483a3ad1a818804da90222602f3f9f20aaed68aa4",
   "force": false,
-  "changelog": "1.0.2 修复：全部启用影视源并行搜索；片源失败自动跨站换源，HLS 清单、密钥和分片统一走本地代理；音乐返回主页后继续播放，并支持主页迷你条暂停、继续和关闭；更新提示补全版本号；大型更新包支持 8 段并行、失败重试及普通下载兜底。"
+  "changelog": "1.0.3 更新：启动自动创建桌面快捷方式；影视搜索按相关度排序、剧集一键复制直链；音乐 VIP 标注保留、试听过滤更聪明（短歌不误杀）；网易云歌单导入同步；播放页收藏、左右滑切歌、歌词快进、列表下一首播放。"
 }
