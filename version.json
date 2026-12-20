@@ -1,10 +1,10 @@
 ﻿{
-    "versionCode":  41,
-    "versionName":  "1.2.39",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.39.apk",
-    "size":  493143,
-    "md5":  "e42e54301e4a409275d5e54fe519f677",
+    "versionCode":  42,
+    "versionName":  "1.2.40",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.40.apk",
+    "size":  497239,
+    "md5":  "803f372969d31a8868c087322691e15d",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.2.39 更新：①影视搜索按相关度排序，最匹配在前、不相关靠后；②剧集支持一键复制直链；③音乐 VIP 歌曲正常展示并标注，只过滤试听片段，短歌不再误杀；④网易云歌单链接/ID 导入同步，播放页收藏互通；⑤播放页左右滑切歌、歌词点击/滑动快进、列表下一首播放"
+    "changelog":  "1.2.40 更新：①播放器新增右滑快进、左滑回退；②更多菜单支持刷新当前源；③HLS流支持音轨/字幕切换；④支持调用系统播放器推送/投屏"
 }

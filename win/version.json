@@ -1,10 +1,10 @@
 {
-  "version": "1.0.3",
-  "versionName": "1.0.3",
-  "url": "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Setup-1.0.3.exe",
-  "portableUrl": "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Portable-1.0.3.exe",
-  "size": 81916769,
-  "sha256": "79194d0b830a5dade0068797190e06ece68c48e52992d5a371225541042aee6e",
+  "version": "1.0.4",
+  "versionName": "1.0.4",
+  "url": "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Setup-1.0.4.exe",
+  "portableUrl": "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Portable-1.0.4.exe",
+  "size": 81917420,
+  "sha256": "68d4550faa89e3cedc982846d7320309860abdab2030e7107df2598c8a352f29",
   "force": false,
-  "changelog": "1.0.3 更新：启动自动创建桌面快捷方式；影视搜索按相关度排序、剧集一键复制直链；音乐 VIP 标注保留、试听过滤更聪明（短歌不误杀）；网易云歌单导入同步；播放页收藏、左右滑切歌、歌词快进、列表下一首播放。"
+  "changelog": "1.0.4 更新：播放器右滑快进、左滑回退；更多菜单支持刷新当前源；HLS流支持音轨/字幕切换；支持调用系统播放器推送/投屏。"
 }
