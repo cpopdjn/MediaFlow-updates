@@ -1,10 +1,10 @@
 ﻿{
-    "versionCode":  39,
-    "versionName":  "1.2.37",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.37.apk",
-    "size":  468567,
-    "md5":  "14fde08a9ccacbbc0c593c3e293a5d4a",
+    "versionCode":  40,
+    "versionName":  "1.2.38",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.38.apk",
+    "size":  484951,
+    "md5":  "6e9cfbc8a7c8c854b86693acffed5185",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.2.37 修复：①播放记录点开可直接选集、并带上多线路备用源自动换源，续播进度取真实播放位置；②抖音等平台解析直链改为多通道择优取最高码率，实测落地 br=1552（约68MB）而非540p档；③快手/小红书/B站改为按体积择优取原画直链；④播放页底部按钮与锁定修复，播放记录按片名+集名去重"
+    "changelog":  "1.2.38 修复：①影视搜索真正并行请求全部已启用采集源，并显示命中/请求源数；②音乐搜索、取址和测速不再因单个慢源丢弃其他结果；③退出沉浸式音乐后由前台服务继续播放，主页可暂停、继续、关闭或返回音乐页；④音乐恢复播放进度，保留原队列自动续播"
 }

@@ -1,0 +1,10 @@
+{
+  "version": "1.0.1",
+  "versionName": "1.0.1",
+  "url": "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Setup-1.0.1.exe",
+  "portableUrl": "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Portable-1.0.1.exe",
+  "size": 81912525,
+  "sha256": "57b113b8cd15014e0154c03ae8602b682e47c283691033ca41a320da4306b9b8",
+  "force": false,
+  "changelog": "1.0.1 修复：全部启用影视源并行搜索；片源失败自动跨站换源，HLS 清单、密钥和分片统一走本地代理；音乐返回主页后继续播放，并支持主页迷你条暂停、继续和关闭；更新提示补全版本号。"
+}
