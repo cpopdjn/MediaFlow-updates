@@ -3,8 +3,8 @@
   "versionName": "1.0.3",
   "url": "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Setup-1.0.3.exe",
   "portableUrl": "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Portable-1.0.3.exe",
-  "size": 81916814,
-  "sha256": "e220f53826b3d109d35dbd8483a3ad1a818804da90222602f3f9f20aaed68aa4",
+  "size": 81916769,
+  "sha256": "79194d0b830a5dade0068797190e06ece68c48e52992d5a371225541042aee6e",
   "force": false,
   "changelog": "1.0.3 更新：启动自动创建桌面快捷方式；影视搜索按相关度排序、剧集一键复制直链；音乐 VIP 标注保留、试听过滤更聪明（短歌不误杀）；网易云歌单导入同步；播放页收藏、左右滑切歌、歌词快进、列表下一首播放。"
 }
