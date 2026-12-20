@@ -1,10 +1,10 @@
 ﻿{
-    "versionCode":  32,
-    "versionName":  "1.2.30",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.30.apk",
-    "size":  456279,
-    "md5":  "02ccaa5219bc281b90e28281217aa800",
+    "versionCode":  39,
+    "versionName":  "1.2.37",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.37.apk",
+    "size":  468567,
+    "md5":  "14fde08a9ccacbbc0c593c3e293a5d4a",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.2.30 全部修复：①聚合搜索改为完成即显示，不再被最慢的源拖住，单源超时改 5 秒、并发提到 8 路，删除两个已确认死亡的源；②搜索、列表、音乐请求增加 12 秒超时兜底，不再出现点了没反应一直转圈；③播放器新增首帧超时自动换源，10 秒不出画面立刻切下一条线路，缓冲卡死继续换源；④保留 1.2.29 的图三极简播放器界面、按钮按压反馈、移除底部误触锁、锁定状态点画面解锁、最近播放兜底写入、视频号需电脑扫码的说明。"
+    "changelog":  "1.2.37 修复：①播放记录点开可直接选集、并带上多线路备用源自动换源，续播进度取真实播放位置；②抖音等平台解析直链改为多通道择优取最高码率，实测落地 br=1552（约68MB）而非540p档；③快手/小红书/B站改为按体积择优取原画直链；④播放页底部按钮与锁定修复，播放记录按片名+集名去重"
 }
