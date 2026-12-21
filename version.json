@@ -1,10 +1,10 @@
 ﻿{
-    "versionCode":  42,
-    "versionName":  "1.2.40",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.40.apk",
+    "versionCode":  43,
+    "versionName":  "1.2.41",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.41.apk",
     "size":  497239,
-    "md5":  "803f372969d31a8868c087322691e15d",
+    "md5":  "c97cfeb8ca06a715066a4dfe8ec408e7",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.2.40 更新：①播放器新增右滑快进、左滑回退；②更多菜单支持刷新当前源；③HLS流支持音轨/字幕切换；④支持调用系统播放器推送/投屏"
+    "changelog":  "1.2.41 更新：①移除网易云歌单导入；②播放记录页新增「最近播放的音乐」，并支持从记录进度续播；③修复沉浸式听歌退出返回主页卡顿"
 }
