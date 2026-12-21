@@ -1,10 +1,10 @@
 {
-    "versionCode":  60,
-    "versionName":  "1.3.28",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.3.28.apk",
-    "size":  789180,
-    "md5":  "34d285d628898b2c22e3059d1bfcdde3",
-    "downloadReferer":  "https://github.com/",
-    "force":  false,
-    "changelog":  "1.3.28 更新：修复音乐播放页返回后强制跳回音乐首页、搜索列表回到顶部的问题；系统返回按当前搜索/二级页回到对应上级；记忆异常重建前的页面和滚动位置；修复播放记录批量操作条与底部导航重叠；增强音乐返回按钮兜底；精简音乐首页空白占位；视频号说明、Cookie 和更新源收进高级设置。"
+  "versionCode": 61,
+  "versionName": "1.3.29",
+  "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.3.29.apk",
+  "size": 891915,
+  "md5": "0831803dfd30d8493777e43097263ae1",
+  "downloadReferer": "https://github.com/",
+  "force": false,
+  "changelog": "1.3.29 更新：影视最新和分类改为并发聚合全部启用源并合并同款；指定首选源能正常播放时不被测速抢切，打不开或卡死时再自动切换更流畅稳定的线路；音乐页默认显示实时热榜并补充全源结果；悬浮碟片改成长按后拖入垃圾桶收起；更新地址锁定为官方推送源并隐藏修改入口。"
 }
