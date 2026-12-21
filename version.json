@@ -1,10 +1,10 @@
-{
-    "versionCode": 49,
-    "versionName": "1.2.47",
-    "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.47.apk",
-    "size": 501335,
-    "md5": "5a6fffc8669fdc72857479256955f98e",
-    "downloadReferer": "https://github.com/",
-    "force": false,
-    "changelog": "1.2.47 更新：①彻底移除成人内容过滤规则，隐藏过滤面板与入口一并删除，不再按片名/分类拦截任何内容，后台历史遗留的过滤配置自动清空；②修复沉浸播放页与首页互相切换时音乐卡顿：进入播放页直接用后台正在播放的直链续播，不再重新取源取址；③后台接管时先让位再起播，避免两路音频短暂重叠；④退出播放页仍用快照直出续播，两个方向都不再断音"
+﻿{
+    "versionCode":  50,
+    "versionName":  "1.2.48",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.48.apk",
+    "size":  505431,
+    "md5":  "db9f86fa17935b775c8ff2662313ec00",
+    "downloadReferer":  "https://github.com/",
+    "force":  false,
+    "changelog":  "1.2.48 更新：修复首页与沉浸播放页互切时音乐卡一下。进入播放页时后台继续出声顶着，播放页静音起播，等页面真的跑起来才让后台让位并淡入；退出播放页时后台先静音起播，等后台真的出声再让页面让位。两个方向都没有静音空档，也不会两路声音叠在一起"
 }
