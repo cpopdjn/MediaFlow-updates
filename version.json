@@ -1,10 +1,10 @@
 ﻿{
-    "versionCode":  45,
-    "versionName":  "1.2.43",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.43.apk",
+    "versionCode":  46,
+    "versionName":  "1.2.44",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.44.apk",
     "size":  505431,
-    "md5":  "c3f6880d5d49243fa16656e4b934ab4d",
+    "md5":  "7e4344ec7305a75ce5888711b0539e59",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.2.43 更新：①成人内容过滤默认开启，并新增隐蔽的过滤规则面板（我的页底部极淡的「·过滤规则」连点 3 次，或连点版本号 7 次打开，可切关闭/标准/严格、追加屏蔽词与放行词）；②放行词优先，正常影片被误拦可直接放行；③修复从沉浸式听歌返回主页时会卡一下的问题"
+    "changelog":  "1.2.44 更新：①修复音乐播放记录不显示/丢失：本机记录与本地缓存双写并互相兜底，读取异常时不再清空已有记录；②本机记录为空时自动用本地缓存恢复并回写，删掉的才不会再冒出；③进入播放记录等二级页时强制重读，播放后返回即可看到新记录与上次进度"
 }
