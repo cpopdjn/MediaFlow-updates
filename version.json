@@ -1,10 +1,10 @@
 ﻿{
-    "versionCode":  44,
-    "versionName":  "1.2.42",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.42.apk",
-    "size":  497239,
-    "md5":  "b72e6904002ca63f51b41f4b50279dce",
+    "versionCode":  45,
+    "versionName":  "1.2.43",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.43.apk",
+    "size":  505431,
+    "md5":  "c3f6880d5d49243fa16656e4b934ab4d",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.2.42 更新：①新增下一首播放，音乐搜索结果与播放列表可一键插到当前播放之后；②视频源加强成人内容过滤，分类、标题、备注、详情全面拦截；③最近播放支持音乐续播"
+    "changelog":  "1.2.43 更新：①成人内容过滤默认开启，并新增隐蔽的过滤规则面板（我的页底部极淡的「·过滤规则」连点 3 次，或连点版本号 7 次打开，可切关闭/标准/严格、追加屏蔽词与放行词）；②放行词优先，正常影片被误拦可直接放行；③修复从沉浸式听歌返回主页时会卡一下的问题"
 }
