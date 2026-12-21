@@ -1,10 +1,10 @@
 {
-  "versionCode": 62,
-  "versionName": "1.3.30",
-  "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.3.30.apk",
-  "size": 891750,
-  "md5": "e4c9b4002ee75a79cad461393f95c29e",
-  "downloadReferer": "https://github.com/",
-  "force": false,
-  "changelog": "1.3.30 更新：应用正式更名为「声幕·Aria」，桌面图标换为薄荷渐变新形象；新增界面内核异常自动恢复，主页崩溃不再黑屏卡死，播放页与音乐页异常会提示重进；开启大内存模式，降低大图与长列表场景的崩溃概率。包名、签名、下载目录与更新地址保持不变，可直接覆盖安装。"
+    "versionCode": 58,
+    "versionName": "1.2.56",
+    "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.56.apk",
+    "size": 1043646,
+    "md5": "339c04ddda57da9d5f537433034a7b78",
+    "downloadReferer": "https://github.com/",
+    "force": false,
+    "changelog": "1.2.56 更新：应用图标更换为全新的紫蓝渐变播放标志，只保留播放图形、去掉图标内的文字；补齐 mdpi 至 xxxhdpi 各屏幕密度图标，适配 Android 8.0 以上自适应图标与圆形图标，Android 13 主题图标同步支持；应用名称保持不变"
 }
