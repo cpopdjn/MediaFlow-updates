@@ -1,10 +1,10 @@
-﻿{
-    "versionCode":  48,
-    "versionName":  "1.2.46",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.46.apk",
-    "size":  505431,
-    "md5":  "48b0fe92cdc5ddbd1b392dc3a590df57",
-    "downloadReferer":  "https://github.com/",
-    "force":  false,
-    "changelog":  "1.2.46 更新：①移除实测确认的成人采集源 155资源(155api.com)，该源为纯AV站（第三方源库标注 is_adult:true / AV-155资源），整站内容含日本无码/有码、国产传媒、麻豆等厂牌，仅靠片名屏蔽无法识别；②同时移除同为AV站的玉兔资源(apiyutu.com)；③种子版本升级到13，已安装用户启动时自动从源列表剔除这两个源，无需手动清理；④其余29个内置影视源已逐个实测，分类为电影/剧集/综艺/动漫/短剧等正常类目"
+{
+    "versionCode": 49,
+    "versionName": "1.2.47",
+    "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.47.apk",
+    "size": 501335,
+    "md5": "5a6fffc8669fdc72857479256955f98e",
+    "downloadReferer": "https://github.com/",
+    "force": false,
+    "changelog": "1.2.47 更新：①彻底移除成人内容过滤规则，隐藏过滤面板与入口一并删除，不再按片名/分类拦截任何内容，后台历史遗留的过滤配置自动清空；②修复沉浸播放页与首页互相切换时音乐卡顿：进入播放页直接用后台正在播放的直链续播，不再重新取源取址；③后台接管时先让位再起播，避免两路音频短暂重叠；④退出播放页仍用快照直出续播，两个方向都不再断音"
 }
