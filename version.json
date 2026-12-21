@@ -1,10 +1,10 @@
 ﻿{
-    "versionCode":  47,
-    "versionName":  "1.2.45",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.45.apk",
+    "versionCode":  48,
+    "versionName":  "1.2.46",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.46.apk",
     "size":  505431,
-    "md5":  "0e6f0e1eb975f2bc65a4ef6e106cc3a2",
+    "md5":  "48b0fe92cdc5ddbd1b392dc3a590df57",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.2.45 更新：①移除成人采集源（豆豆资源）并在启动时自动禁用残留配置，从源头断掉整站成人内容；②过滤词表升级：新增成人分类精确黑名单（伦理/理论片/港台三级/两性课堂/写真热舞/擦边短剧/传媒厂牌等38项），分类级拦截不再依赖片名；③修正误伤：裸/福利/成人等泛词收窄为裸体、福利姬、成人向等，避免裸婚、福利院、成人礼等正常片被误杀；④默认过滤档位提升为最严档，仍可在隐蔽面板调回标准档"
+    "changelog":  "1.2.46 更新：①移除实测确认的成人采集源 155资源(155api.com)，该源为纯AV站（第三方源库标注 is_adult:true / AV-155资源），整站内容含日本无码/有码、国产传媒、麻豆等厂牌，仅靠片名屏蔽无法识别；②同时移除同为AV站的玉兔资源(apiyutu.com)；③种子版本升级到13，已安装用户启动时自动从源列表剔除这两个源，无需手动清理；④其余29个内置影视源已逐个实测，分类为电影/剧集/综艺/动漫/短剧等正常类目"
 }
