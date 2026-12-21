@@ -1,10 +1,10 @@
 {
-    "versionCode":  59,
-    "versionName":  "1.3.27",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.3.27.apk",
-    "size":  735513,
-    "md5":  "65961e8409357a5c72eecb1711deec14",
+    "versionCode":  60,
+    "versionName":  "1.3.28",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.3.28.apk",
+    "size":  789180,
+    "md5":  "34d285d628898b2c22e3059d1bfcdde3",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.3.27 更新：修复音乐播放记录异常导致首页热门影视和热门音乐一直加载；搜索输入时自动收起底部导航并滚动到搜索按钮；我的追剧新增继续播放按钮、看到的集数摘要，详情内高亮并自动定位上次选集。"
+    "changelog":  "1.3.28 更新：修复音乐播放页返回后强制跳回音乐首页、搜索列表回到顶部的问题；系统返回按当前搜索/二级页回到对应上级；记忆异常重建前的页面和滚动位置；修复播放记录批量操作条与底部导航重叠；增强音乐返回按钮兜底；精简音乐首页空白占位；视频号说明、Cookie 和更新源收进高级设置。"
 }
