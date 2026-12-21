@@ -1,10 +1,10 @@
 {
-  "versionCode": 58,
-  "versionName": "1.3.0",
-  "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.3.0.apk",
-  "size": 673725,
-  "md5": "a5fc7cc07ed8305b66e9f0bebe605871",
-  "downloadReferer": "https://github.com/",
-  "force": false,
-  "changelog": "1.3.0 更新：点歌立即写入播放记录，原生历史保存增加并发保护并同步落盘；首页新增热门电视剧与热门音乐；移除顶部重复的热门播放、最新更新、采集源入口；适配状态栏、刘海屏、手势导航条与矮屏幕，避免按钮贴边或无法点击。"
+    "versionCode":  58,
+    "versionName":  "1.3.26",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.3.26.apk",
+    "size":  673725,
+    "md5":  "a166090d4c1e898c0eba1289328aca8e",
+    "downloadReferer":  "https://github.com/",
+    "force":  false,
+    "changelog":  "1.3.26 更新：点歌立即写入播放记录，原生历史保存增加并发保护并同步落盘；首页新增热门电视剧与热门音乐；移除顶部重复的热门播放、最新更新、采集源入口；适配状态栏、刘海屏、手势导航条与矮屏幕，避免按钮贴边或无法点击。"
 }
