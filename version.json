@@ -1,10 +1,10 @@
 {
-  "versionCode": 61,
-  "versionName": "1.3.29",
-  "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.3.29.apk",
-  "size": 891915,
-  "md5": "0831803dfd30d8493777e43097263ae1",
+  "versionCode": 62,
+  "versionName": "1.3.30",
+  "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.3.30.apk",
+  "size": 891750,
+  "md5": "e4c9b4002ee75a79cad461393f95c29e",
   "downloadReferer": "https://github.com/",
   "force": false,
-  "changelog": "1.3.29 更新：影视最新和分类改为并发聚合全部启用源并合并同款；指定首选源能正常播放时不被测速抢切，打不开或卡死时再自动切换更流畅稳定的线路；音乐页默认显示实时热榜并补充全源结果；悬浮碟片改成长按后拖入垃圾桶收起；更新地址锁定为官方推送源并隐藏修改入口。"
+  "changelog": "1.3.30 更新：应用正式更名为「声幕·Aria」，桌面图标换为薄荷渐变新形象；新增界面内核异常自动恢复，主页崩溃不再黑屏卡死，播放页与音乐页异常会提示重进；开启大内存模式，降低大图与长列表场景的崩溃概率。包名、签名、下载目录与更新地址保持不变，可直接覆盖安装。"
 }
