@@ -1,1 +1,10 @@
-{"versionCode":51,"versionName":"1.2.49","url":"https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.49.apk","size":562921,"md5":"61084d8e33553b46a87f0d3c72775821","downloadReferer":"https://github.com/","force":false,"changelog":"1.2.49 更新：彻底修复首页与播放页互切断音（播放页常驻，不再销毁重建）；修复音乐播放记录不出现在播放记录页；播放界面全新可爱样式：中间播放暂停、左右上下集、进度条上移、选集弹窗自动定位当前播放、片头片尾与画面比例收进更多弹窗、复制直链按钮缩小；搜索页改按名字与最新更新排序"}
+﻿{
+    "versionCode":  52,
+    "versionName":  "1.2.50",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.50.apk",
+    "size":  645053,
+    "md5":  "9d7acaee195ffc63d2565f7031dbf910",
+    "downloadReferer":  "https://github.com/",
+    "force":  false,
+    "changelog":  "1.2.50 更新：播放页修复——更多弹窗不再被遮挡、锁定真正生效、暂停/上下集/进度条全屏竖屏常驻不消失；选源改为流畅优先（飞飞优先但以流畅为准）；主页恢复音乐栏并新增可拖动吸边的旋转CD音乐球；从沉浸播放页退出回到音乐主界面而不是总主页"
+}
