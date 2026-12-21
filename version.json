@@ -1,10 +1,10 @@
 {
-    "versionCode":  57,
-    "versionName":  "1.2.55",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.55.apk",
-    "size":  665533,
-    "md5":  "1d25cfa8106611d35d181ec7793c1371",
-    "downloadReferer":  "https://github.com/",
-    "force":  false,
-    "changelog":  "1.2.55 更新：音乐播放记录改为点歌即写、离开播放页再补写一次，播放记录页强制重读本机记录，音乐分区标题直接显示已记录歌曲数；合并本机与原生记录时按时间稳定排序，同一毫秒连写也不会把新旧顺序颠倒；沉浸播放页左上角返回按钮改为直达退出，选集弹窗打开时顶部返回键不再被遮挡；首页恢复热门播放入口，点一下跳到全源热榜并强制重新拉取；选集按钮改为显示播放页自带的剧集原名，名字过长自动换行不截断"
+  "versionCode": 58,
+  "versionName": "1.3.0",
+  "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.3.0.apk",
+  "size": 673725,
+  "md5": "a5fc7cc07ed8305b66e9f0bebe605871",
+  "downloadReferer": "https://github.com/",
+  "force": false,
+  "changelog": "1.3.0 更新：点歌立即写入播放记录，原生历史保存增加并发保护并同步落盘；首页新增热门电视剧与热门音乐；移除顶部重复的热门播放、最新更新、采集源入口；适配状态栏、刘海屏、手势导航条与矮屏幕，避免按钮贴边或无法点击。"
 }
