@@ -1,10 +1,10 @@
 {
-    "versionCode":  58,
-    "versionName":  "1.3.26",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.3.26.apk",
-    "size":  673725,
-    "md5":  "a166090d4c1e898c0eba1289328aca8e",
+    "versionCode":  59,
+    "versionName":  "1.3.27",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.3.27.apk",
+    "size":  735513,
+    "md5":  "65961e8409357a5c72eecb1711deec14",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.3.26 更新：点歌立即写入播放记录，原生历史保存增加并发保护并同步落盘；首页新增热门电视剧与热门音乐；移除顶部重复的热门播放、最新更新、采集源入口；适配状态栏、刘海屏、手势导航条与矮屏幕，避免按钮贴边或无法点击。"
+    "changelog":  "1.3.27 更新：修复音乐播放记录异常导致首页热门影视和热门音乐一直加载；搜索输入时自动收起底部导航并滚动到搜索按钮；我的追剧新增继续播放按钮、看到的集数摘要，详情内高亮并自动定位上次选集。"
 }
