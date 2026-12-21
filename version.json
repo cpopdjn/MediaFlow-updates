@@ -1,10 +1,10 @@
 {
-    "versionCode": 58,
-    "versionName": "1.2.56",
-    "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.56.apk",
-    "size": 1043646,
-    "md5": "339c04ddda57da9d5f537433034a7b78",
+    "versionCode": 63,
+    "versionName": "1.4.0",
+    "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.4.0.apk",
+    "size": 1200020,
+    "md5": "a68eae6cb2d598148c32e520b6b6f45e",
     "downloadReferer": "https://github.com/",
     "force": false,
-    "changelog": "1.2.56 更新：应用图标更换为全新的紫蓝渐变播放标志，只保留播放图形、去掉图标内的文字；补齐 mdpi 至 xxxhdpi 各屏幕密度图标，适配 Android 8.0 以上自适应图标与圆形图标，Android 13 主题图标同步支持；应用名称保持不变"
+    "changelog": "1.4.0 更新：应用图标更换为紫蓝渐变播放标志，图标内不含任何文字，补齐 mdpi 至 xxxhdpi 各屏幕密度图标，适配 Android 8.0 以上自适应图标与圆形图标；应用名称保持「声幕·Aria」不变；版本号进位规则改为每个次版本 0~30 封顶（1.2.30 之后是 1.3.0，1.3.30 之后是 1.4.0）；修正更新通道版本线被回退的问题，本版高于 1.3.30。"
 }
