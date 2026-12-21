@@ -1,10 +1,10 @@
 ﻿{
-    "versionCode":  46,
-    "versionName":  "1.2.44",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.44.apk",
+    "versionCode":  47,
+    "versionName":  "1.2.45",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.45.apk",
     "size":  505431,
-    "md5":  "7e4344ec7305a75ce5888711b0539e59",
+    "md5":  "0e6f0e1eb975f2bc65a4ef6e106cc3a2",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.2.44 更新：①修复音乐播放记录不显示/丢失：本机记录与本地缓存双写并互相兜底，读取异常时不再清空已有记录；②本机记录为空时自动用本地缓存恢复并回写，删掉的才不会再冒出；③进入播放记录等二级页时强制重读，播放后返回即可看到新记录与上次进度"
+    "changelog":  "1.2.45 更新：①移除成人采集源（豆豆资源）并在启动时自动禁用残留配置，从源头断掉整站成人内容；②过滤词表升级：新增成人分类精确黑名单（伦理/理论片/港台三级/两性课堂/写真热舞/擦边短剧/传媒厂牌等38项），分类级拦截不再依赖片名；③修正误伤：裸/福利/成人等泛词收窄为裸体、福利姬、成人向等，避免裸婚、福利院、成人礼等正常片被误杀；④默认过滤档位提升为最严档，仍可在隐蔽面板调回标准档"
 }
