@@ -1,10 +1,10 @@
 {
-    "versionCode": 63,
-    "versionName": "1.4.0",
-    "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.4.0.apk",
-    "size": 1200020,
-    "md5": "a68eae6cb2d598148c32e520b6b6f45e",
-    "downloadReferer": "https://github.com/",
-    "force": false,
-    "changelog": "1.4.0 更新：应用图标更换为紫蓝渐变播放标志，图标内不含任何文字，补齐 mdpi 至 xxxhdpi 各屏幕密度图标，适配 Android 8.0 以上自适应图标与圆形图标；应用名称保持「声幕·Aria」不变；版本号进位规则改为每个次版本 0~30 封顶（1.2.30 之后是 1.3.0，1.3.30 之后是 1.4.0）；修正更新通道版本线被回退的问题，本版高于 1.3.30。"
+    "versionCode":  64,
+    "versionName":  "1.4.1",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.4.1.apk",
+    "size":  1274081,
+    "md5":  "1ac031c4c65d63bee82dfc6321aa0ba4",
+    "downloadReferer":  "https://github.com/",
+    "force":  false,
+    "changelog":  "1.4.1 更新：进入首页或音乐页自动拉取热门音乐，不再停在「正在聚合」；热门/最新/榜单合并结果首屏展示 30 首并支持「加载更多」，不再只给 12 首；切换页面按页记住并还原滚动位置，详情浮层仅首次打开置顶，从播放页返回不再回顶；统一底部导航与安全区留白、浮层打开时收起底栏与迷你播放条，减少遮挡与底部空白。"
 }
