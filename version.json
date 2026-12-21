@@ -1,10 +1,10 @@
 ﻿{
-    "versionCode":  50,
-    "versionName":  "1.2.48",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.48.apk",
-    "size":  505431,
-    "md5":  "db9f86fa17935b775c8ff2662313ec00",
+    "versionCode":  51,
+    "versionName":  "1.2.49",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.49.apk",
+    "size":  562921,
+    "md5":  "61084d8e33553b46a87f0d3c72775821",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.2.48 更新：修复首页与沉浸播放页互切时音乐卡一下。进入播放页时后台继续出声顶着，播放页静音起播，等页面真的跑起来才让后台让位并淡入；退出播放页时后台先静音起播，等后台真的出声再让页面让位。两个方向都没有静音空档，也不会两路声音叠在一起"
+    "changelog":  "1.2.49 更新：彻底修复首页与播放页互切断音（播放页常驻，不再销毁重建）；修复音乐播放记录不出现在播放记录页；播放界面全新可爱样式：中间播放暂停、左右上下集、进度条上移、选集弹窗自动定位当前播放、片头片尾与画面比例收进更多弹窗、复制直链按钮缩小；搜索页改按名字与最新更新排序"
 }
