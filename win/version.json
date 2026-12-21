@@ -1,10 +1,10 @@
 {
-  "version": "1.0.4",
-  "versionName": "1.0.4",
-  "url": "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Setup-1.0.4.exe",
-  "portableUrl": "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Portable-1.0.4.exe",
-  "size": 81917420,
-  "sha256": "68d4550faa89e3cedc982846d7320309860abdab2030e7107df2598c8a352f29",
-  "force": false,
-  "changelog": "1.0.4 更新：播放器右滑快进、左滑回退；更多菜单支持刷新当前源；HLS流支持音轨/字幕切换；支持调用系统播放器推送/投屏。"
+    "version":  "1.0.5",
+    "versionName":  "1.0.5",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Setup-1.0.5.exe",
+    "portableUrl":  "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Portable-1.0.5.exe",
+    "size":  81917384,
+    "sha256":  "53ee76211d3cbd56b9eec42df9576c96c30f42b7ac5f77dd584ebdc9288293c5",
+    "force":  false,
+    "changelog":  "1.0.5 更新：①与手机版同步，移除纯成人采集源 155资源、玉兔资源、豆豆资源；②移除成人内容过滤规则，不再按片名/分类拦截内容；③源列表清理后其余内置影视源均可正常搜索与播放"
 }
