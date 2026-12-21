@@ -1,10 +1,10 @@
 {
-    "versionCode":  52,
-    "versionName":  "1.2.50",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.50.apk",
+    "versionCode":  53,
+    "versionName":  "1.2.51",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.51.apk",
     "size":  645053,
-    "md5":  "9d7acaee195ffc63d2565f7031dbf910",
+    "md5":  "ca056c7e3cdd25bc01dd77d2159da283",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.2.50 更新：播放页——更多弹窗不再重叠遮挡、原生面板与弹窗互斥、锁定真正生效并带小锁解锁、暂停/上下集/进度条在全屏竖屏常驻不消失；选源改为流畅优先（飞飞优先但以流畅为准）；音乐播放记录改为原生侧兜底写入+主页定时刷新，不再漏记；主页恢复音乐栏并新增可拖动吸边的旋转CD音乐球；从沉浸播放页退出回到音乐主界面而不是总主页"
+    "changelog":  "1.2.51 更新：播放记录页音乐记录修复（沉浸页听的歌也会入历史）；底栏迷你播放条取消，只保留悬浮CD球；视频全屏真正横屏且保留当前控制UI；CD球静置5秒自动吸附到边缘并半透明缩小；片头片尾跳过秒数可直接输入自定义；播放控制UI恢复自动隐藏不再挡画面；选集面板显示清晰集号、外部点进当前集高亮、列表不再显示不全"
 }
