@@ -1,10 +1,10 @@
 ﻿{
-    "versionCode":  43,
-    "versionName":  "1.2.41",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.41.apk",
+    "versionCode":  44,
+    "versionName":  "1.2.42",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.42.apk",
     "size":  497239,
-    "md5":  "c97cfeb8ca06a715066a4dfe8ec408e7",
+    "md5":  "b72e6904002ca63f51b41f4b50279dce",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.2.41 更新：①移除网易云歌单导入；②播放记录页新增「最近播放的音乐」，并支持从记录进度续播；③修复沉浸式听歌退出返回主页卡顿"
+    "changelog":  "1.2.42 更新：①新增下一首播放，音乐搜索结果与播放列表可一键插到当前播放之后；②视频源加强成人内容过滤，分类、标题、备注、详情全面拦截；③最近播放支持音乐续播"
 }
