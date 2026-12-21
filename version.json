@@ -1,10 +1,10 @@
 {
-    "versionCode":  53,
-    "versionName":  "1.2.51",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.51.apk",
-    "size":  645053,
-    "md5":  "ca056c7e3cdd25bc01dd77d2159da283",
+    "versionCode":  54,
+    "versionName":  "1.2.52",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.2.52.apk",
+    "size":  657341,
+    "md5":  "cae7ced6ccaa42ff311c3e8cac834533",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.2.51 更新：播放记录页音乐记录修复（沉浸页听的歌也会入历史）；底栏迷你播放条取消，只保留悬浮CD球；视频全屏真正横屏且保留当前控制UI；CD球静置5秒自动吸附到边缘并半透明缩小；片头片尾跳过秒数可直接输入自定义；播放控制UI恢复自动隐藏不再挡画面；选集面板显示清晰集号、外部点进当前集高亮、列表不再显示不全"
+    "changelog":  "1.2.52 更新：新增直链播放入口，粘贴 m3u8/mp4/flv/mp3 等直链即可开播，多行直链按顺序组成选集；播放源支持订阅地址与配置正文导入，兼容 JSON 采集源、m3u 播放列表与「名称,地址」纯文本，媒体直链导入后直接进播放；源列表默认全部勾选，支持逐项启停、全选/全不选/反选，以及批量启用、停用、删除；播放记录新增管理模式，可多选、全选、反选后批量删除影视与音乐记录；「我的」页新增直链播放与播放源管理入口"
 }
