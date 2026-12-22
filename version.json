@@ -1,10 +1,10 @@
 {
-    "versionCode":  77,
-    "versionName":  "1.4.14",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.4.14.apk",
+    "versionCode":  78,
+    "versionName":  "1.4.15",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.4.15.apk",
     "size":  998242,
-    "md5":  "4928f89fc4acc2fd8f9dce3f0bffedc1",
+    "md5":  "e04cfb8ebd923a6f50f51d551e371584",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.4.14 更新：修播放源不稳定、明明能播却播不出。①无后缀直链（.../play/abcd、.../hls/1 这类）不再被当成播放页干等 8 秒，也不再被判成不可用，改为先嗅探再验真；②播放类型判断反转：只有 mp4/webm/mov 走原生播放器，其余（含无后缀 HLS）一律先上 hls.js，清单读不出来再回落原生试一次；③验真阈值下调，6~10KB 的短分片不再被误判为空源，被误杀的线路重新可用；④解码失败/格式不支持（WebView 解不了）直接跳过换源，不再黑屏转圈；⑤HLS 是 HEVC/AV1 编码时提前识别并自动换源；⑥跨站备用源统一走本地代理，避免 UA/Referer 被拦导致 403 黑屏；⑦本地代理并发从 12 提到 32、HTTP 连接池 16 提到 48，mp4 长连接不再挤掉测速和分片请求。"
+    "changelog":  "1.4.15 更新：选源与切源更省心。①进入播放页只按测速+验真结果自动选最流畅的源，起播阶段不再因为测速数字更好就抢切；②源一旦开始出画面就固定使用，卡顿只自动降画质、不再自动换源；③移除「网络带宽不足，已降低画质」这个反复弹出的提示，画质变化只看右下角档位标签；④首帧等待从 6 秒放宽到 12 秒、持续缓冲无进展从 8 秒放宽到 15 秒，慢一点的源也有机会播出来；⑤降画质幅度收窄，开场不会再一上来就糊；⑥切源提示、容器/编码不支持提示统一缩短为一句，不再挡字幕。"
 }
