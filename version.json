@@ -1,10 +1,10 @@
 {
-    "versionCode":  76,
-    "versionName":  "1.4.13",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.4.13.apk",
-    "size":  994146,
-    "md5":  "1b2e63fbc2f7e8452edaf40c9fc4e3da",
+    "versionCode":  77,
+    "versionName":  "1.4.14",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.4.14.apk",
+    "size":  998242,
+    "md5":  "4928f89fc4acc2fd8f9dce3f0bffedc1",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.4.13 更新：首页热门刷新动效改为逐行弹出。①去掉了 1.4.12 的顶部流光条和列表轻微呼吸，改成刷新后每一条热门从下往上缓慢弹出，一条接一条依次出现，间隔约 0.1 秒，整块不再硬切；②手动下拉刷新时即使新结果和旧内容完全一致，也会重放一次逐行弹出，让「确实刷新过了」能被看见；③内容不变仍不重绘，封面不会反复重载，之前「一闪一闪」的根因保持修复；④刷新失败时列表保持原样，只提示一句。"
+    "changelog":  "1.4.14 更新：修播放源不稳定、明明能播却播不出。①无后缀直链（.../play/abcd、.../hls/1 这类）不再被当成播放页干等 8 秒，也不再被判成不可用，改为先嗅探再验真；②播放类型判断反转：只有 mp4/webm/mov 走原生播放器，其余（含无后缀 HLS）一律先上 hls.js，清单读不出来再回落原生试一次；③验真阈值下调，6~10KB 的短分片不再被误判为空源，被误杀的线路重新可用；④解码失败/格式不支持（WebView 解不了）直接跳过换源，不再黑屏转圈；⑤HLS 是 HEVC/AV1 编码时提前识别并自动换源；⑥跨站备用源统一走本地代理，避免 UA/Referer 被拦导致 403 黑屏；⑦本地代理并发从 12 提到 32、HTTP 连接池 16 提到 48，mp4 长连接不再挤掉测速和分片请求。"
 }
