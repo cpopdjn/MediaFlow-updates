@@ -1,10 +1,10 @@
 {
-    "versionCode": 66,
-    "versionName": "1.4.3",
-    "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.4.3.apk",
-    "size": 1233507,
-    "md5": "9f834d0f40d75ca018c172935cf8d40f",
-    "downloadReferer": "https://github.com/",
-    "force": false,
-    "changelog": "1.4.3 更新：他人歌单一键打开修复——支持粘贴分享短链/纯数字 ID，官方详情、v6 详情+批量补曲、三条镜像依次兜底，12 秒总预算内必定给出结果，失败时直接显示具体原因；歌单页与追剧页的空态改成紧凑提示，不再用大图标占满半屏；修复部分机型/时机下 WebView 桥未就绪导致追剧页误报「需要原生环境」，原生就绪后自动补加载首页；补回 vodList 原生接口注解，恢复采集源列表与首页聚合能力。"
+    "versionCode":  67,
+    "versionName":  "1.4.4",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.4.4.apk",
+    "size":  1376867,
+    "md5":  "7d784e40546be9faf5b449291e97558f",
+    "downloadReferer":  "https://github.com/",
+    "force":  false,
+    "changelog":  "1.4.4 更新：修复顶部分类标签（最新更新/播放管理/播放记录/我的收藏/我的）点击无反应或卡死——分类与列表加载加入超时自愈，桥回调丢失后自动复位按钮与状态，切页时同步清理残留 loading；缺图卡片的首字母占位改为小尺寸圆角块，追剧页、首页、搜索结果统一收敛，不再突兀放大；下线他人歌单/导入歌单功能（网易云歌单需登录），删除入口、页面、菜单与相关接口，不留死链与空页；应用图标换新，图形与配色按原图 1:1 保留，补齐各密度与自适应/圆形裁切；修复平板与横屏下右侧、底部黑边，导航栏透明、内容取消居中留白并铺满屏幕。"
 }
