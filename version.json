@@ -1,10 +1,10 @@
 {
-    "versionCode": 70,
-    "versionName": "1.4.7",
-    "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.4.7.apk",
-    "size": 1504171,
-    "md5": "0015f55c385584234c18b38c8b015b3c",
+    "versionCode": 71,
+    "versionName": "1.4.8",
+    "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.4.8.apk",
+    "size": 1512363,
+    "md5": "31c1ae16dfe8daac5f1849b3fc802d46",
     "downloadReferer": "https://github.com/",
     "force": false,
-    "changelog": "1.4.7 更新：①封面占位彻底去文字——首页热门、追剧、搜索结果、播放记录、我喜欢的等所有列表，封面缺失时只显示纯渐变色块加小号居中图标，不再出现左上角粗大首字母；②冷启动或重新进入 App 一律回到首页并位于顶部，清理跨会话恢复的持久化滚动位置；③同一会话内从详情返回、关闭浮层回到列表时恢复原滚动位置；④首页热门进入即有内容——先渲染上次缓存结果，后台静默补齐并保持先到先展示，刷新失败保留旧内容；⑤音乐直链只采用完整可播放地址，VIP 曲目照常展示与抓取，试听片段（30 秒片段、trial 标记、明显短于曲目实际时长）一律不采用并换源重试。"
+    "changelog": "1.4.8 更新：①修复首页板块（热门电视剧、新片速递等）封面不显示、只露灰色占位块的问题——采集源海报字段兼容 vod_pic/vod_pic_thumb/vod_pic_slide/vod_pic_big/pic/cover 多候选，直连失败自动换下一个候选，仍失败再走本地图片代理（带浏览器 UA 与同域 Referer）绕过防盗链与连接重置，http/https 自动互备，全部失败才降级为小图标占位且不出现任何文字；②首页缓存版本升级，旧的坏图海报缓存自动失效重建。"
 }
