@@ -1,10 +1,10 @@
 {
-    "versionCode":  64,
-    "versionName":  "1.4.1",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.4.1.apk",
-    "size":  1274081,
-    "md5":  "1ac031c4c65d63bee82dfc6321aa0ba4",
-    "downloadReferer":  "https://github.com/",
-    "force":  false,
-    "changelog":  "1.4.1 更新：进入首页或音乐页自动拉取热门音乐，不再停在「正在聚合」；热门/最新/榜单合并结果首屏展示 30 首并支持「加载更多」，不再只给 12 首；切换页面按页记住并还原滚动位置，详情浮层仅首次打开置顶，从播放页返回不再回顶；统一底部导航与安全区留白、浮层打开时收起底栏与迷你播放条，减少遮挡与底部空白。"
+    "versionCode": 65,
+    "versionName": "1.4.2",
+    "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.4.2.apk",
+    "size": 1229411,
+    "md5": "2e0a333e38acaabcb49e846b1cb8951c",
+    "downloadReferer": "https://github.com/",
+    "force": false,
+    "changelog": "1.4.2 更新：修复列表页与搜索结果页滑动后被强制拉回顶部的根因，多源结果陆续返回或加载更多时保持当前位置，可正常浏览下方资源；首页热门改为多源并发聚合、先到先展示，进入首页超过 90 秒自动刷新并支持顶部下拉手动刷新，刷新失败保留旧内容不再空白；搜索结果按片源与片名去重，同系列不同季不再误合并，空数据与无封面条目改为首字占位，不再出现空白卡片；搜索筛选栏吸顶并增加状态栏遮罩，不再被顶到状态栏；底部迷你播放条与内容留白对齐，不再大面积压住列表；新增「他人歌单」入口，支持粘贴网易云歌单链接或 ID 直接拉取并收藏；补齐启动白屏/黑屏自动恢复、WebView 渲染进程崩溃与主框架加载失败兜底、坏图隐藏与全局未捕获异常记录。"
 }
