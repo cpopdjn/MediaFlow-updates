@@ -1,10 +1,10 @@
 {
-    "versionCode": 71,
-    "versionName": "1.4.8",
-    "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.4.8.apk",
-    "size": 1512363,
-    "md5": "31c1ae16dfe8daac5f1849b3fc802d46",
-    "downloadReferer": "https://github.com/",
-    "force": false,
-    "changelog": "1.4.8 更新：①修复首页板块（热门电视剧、新片速递等）封面不显示、只露灰色占位块的问题——采集源海报字段兼容 vod_pic/vod_pic_thumb/vod_pic_slide/vod_pic_big/pic/cover 多候选，直连失败自动换下一个候选，仍失败再走本地图片代理（带浏览器 UA 与同域 Referer）绕过防盗链与连接重置，http/https 自动互备，全部失败才降级为小图标占位且不出现任何文字；②首页缓存版本升级，旧的坏图海报缓存自动失效重建。"
+  "versionCode": 72,
+  "versionName": "1.4.9",
+  "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.4.9.apk",
+  "size": 990050,
+  "md5": "f4ab514d4b1fda3e4be4a73fc43ef285",
+  "downloadReferer": "https://github.com/",
+  "force": false,
+  "changelog": "1.4.9 更新：①修复选完集进播放页要么黑屏、要么画面要等很久——播放页现在先立即打开骨架，线路解析与测速全部改后台异步，解析出可用线路立刻起播；②修复播放页左上角返回键按了没反应——返回点击加了页面内三层兜底调用，并在原生侧加左上角触摸保险，页面没退就由原生强制关闭；③修复抓取视频源不稳定——解析失败不再缓存 30 分钟，失败只保留极短时间，带 Referer 被防盗链拦下时自动换请求头重试；④修复抓取直链播放等待久——关闭起播前的带宽测试，缩短清单/分片加载超时与重试次数，代理连接超时、读超时与 DNS 预热时间下调，并发处理线程加倍。"
 }
