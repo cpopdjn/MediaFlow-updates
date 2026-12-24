@@ -1,10 +1,10 @@
 {
-    "versionCode":  108,
-    "versionName":  "1.5.13",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.5.13.apk",
+    "versionCode":  109,
+    "versionName":  "1.5.14",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.5.14.apk",
     "size":  2782282,
-    "md5":  "853fd65114af57cea00740eaa5ec0694",
+    "md5":  "b4e908078eadd5fbe804c1d55031b0e4",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.5.13 更新：修复音乐播放页再次进入时清掉主界面，导致返回先回首页、列表刷新和位置丢失的问题。正常返回直接显示进入前的原页原位置，不切页、不补滚；系统重建时先恢复再显示，不自动重跑视频和音乐来源。修复源测速结果被异常清零的问题，按真实分片速度优先选择快源。"
+    "changelog":  "1.5.14 更新：重点缩短视频和音乐的首播等待。视频直链不再同时运行原生与页面两套测速，当前源不重复拉取首片，备用快源验真后可在首帧前提前接管，失败换源超时收紧。音乐改为多个兼容端点同时取址、首个可用地址立即播放，真正出声后再补候选与轻量预取下一首；修复 play 事件误取消看门狗、旧失败地址导致未等新候选就跳歌的问题，5 秒未出声自动换源。保留上一版播放页返回原页原位置、不刷新来源的修复。"
 }
