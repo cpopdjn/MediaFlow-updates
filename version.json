@@ -1,10 +1,10 @@
 {
-    "versionCode": 104,
-    "versionName": "1.5.9",
-    "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.5.9.apk",
-    "size": 2749340,
-    "md5": "84b627a21c94d01f31cd8e2bf89d82d0",
+    "versionCode": 105,
+    "versionName": "1.5.10",
+    "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.5.10.apk",
+    "size": 2778186,
+    "md5": "1ff22ace0b020e08e141f8352bd4a897",
     "downloadReferer": "https://github.com/",
     "force": false,
-    "changelog": "1.5.9 更新：从架构上根治「退出播放页位置不对」。以前追剧首页、听歌首页、历史、喜欢这些页面都挤在同一个滚动文档里，返回时只能靠“先切页签、再把滚动位置搬回去”补一次，网慢一点就会先闪到顶部再定位。现在每个首页都是自己独立、常驻的滚动容器：点进详情、进沉浸播放页、再退回来，原页面的 DOM、列表和滚动位置全程都不卸载，回来就是离开那一刻的样子，不再有任何补滚和还原动作。同时去掉了冷启动时首帧藏整页、随后再切页签的老补丁：启动只显示当前主页。"
+    "changelog": "1.5.10 修复：上一版把每个页面改成独立常驻滚动容器后，音乐页、搜索页等下拉页出现整页空白（内容被顶出屏幕）。本次修正页面定位规则，追剧、音乐、我的三个首页及播放记录等二级页全部恢复正常显示，返回原位不受影响。"
 }
