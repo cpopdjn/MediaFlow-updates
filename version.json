@@ -1,10 +1,10 @@
 {
-    "versionCode":  110,
-    "versionName":  "1.5.15",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.5.15.apk",
+    "versionCode":  111,
+    "versionName":  "1.5.16",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.5.16.apk",
     "size":  2782282,
-    "md5":  "0f2d90e600ea5768363c1b3559efcf4a",
+    "md5":  "b6c72adc8ead541fa58021bbc8775564",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.5.15 更新：修复 VIP 歌曲先播放 30 秒试听、随后才切换免费源的问题。新音乐地址先读取时长并确认完整版，试听在出声前直接拦截并立即补取免费完整源；只有验证为完整版的地址才写入快速播放缓存，找不到完整版时不再拿最长试听凑数。保留视频与音乐首播加速：视频备用快源提前接管，音乐多端点同时取址，拿到地址后 5 秒未出声自动换源，真正出声后才轻量预取下一首。播放页返回仍保持原页原位置、不刷新来源。"
+    "changelog":  "1.5.16 更新：播放体验更安静。音乐拦截 VIP 试听、搜索免费完整版、自动切换音源，以及视频解析线路、自动换源等后台处理不再反复弹窗；自动处理逻辑和播放速度保持不变。真正找不到可播放来源时仍会明确提示，收藏、锁屏等手动操作反馈不受影响。播放页返回继续保持原页原位置，不刷新来源。"
 }
