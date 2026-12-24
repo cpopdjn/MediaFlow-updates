@@ -1,10 +1,10 @@
 {
-    "versionCode":  106,
-    "versionName":  "1.5.11",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.5.11.apk",
+    "versionCode":  107,
+    "versionName":  "1.5.12",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.5.12.apk",
     "size":  2778186,
-    "md5":  "af9f6d2aaded3b3f4a7c60fcb7d5e249",
+    "md5":  "af5199d124e2774d320f8fec943b339d",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.5.11 更新：继续修音乐沉浸页返回体验。热榜异步补全或加载更多导致列表重绘时保持原位置，新的搜索/分类结果自动回到顶部；从播放页返回时不再重建隐藏的播放记录 DOM，减少返回瞬间卡顿。视频探测补充清单请求超时和异常兜底，卡住的线路会更快让位给可用源。"
+    "changelog":  "1.5.12 更新：重点修沉浸播放页返回后列表回顶、视频源重新聚合的问题。返回主界面时会校准到进入播放前的位置；若系统在播放期间回收了主界面，重建后优先使用本地首页和音乐热榜缓存恢复，不自动重刷全部来源。正常从桌面冷启动仍回到首页顶部。"
 }
