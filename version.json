@@ -1,10 +1,10 @@
 {
-    "versionCode": 105,
-    "versionName": "1.5.10",
-    "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.5.10.apk",
-    "size": 2778186,
-    "md5": "1ff22ace0b020e08e141f8352bd4a897",
-    "downloadReferer": "https://github.com/",
-    "force": false,
-    "changelog": "1.5.10 修复：上一版把每个页面改成独立常驻滚动容器后，音乐页、搜索页等下拉页出现整页空白（内容被顶出屏幕）。本次修正页面定位规则，追剧、音乐、我的三个首页及播放记录等二级页全部恢复正常显示，返回原位不受影响。"
+    "versionCode":  106,
+    "versionName":  "1.5.11",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.5.11.apk",
+    "size":  2778186,
+    "md5":  "af9f6d2aaded3b3f4a7c60fcb7d5e249",
+    "downloadReferer":  "https://github.com/",
+    "force":  false,
+    "changelog":  "1.5.11 更新：继续修音乐沉浸页返回体验。热榜异步补全或加载更多导致列表重绘时保持原位置，新的搜索/分类结果自动回到顶部；从播放页返回时不再重建隐藏的播放记录 DOM，减少返回瞬间卡顿。视频探测补充清单请求超时和异常兜底，卡住的线路会更快让位给可用源。"
 }
