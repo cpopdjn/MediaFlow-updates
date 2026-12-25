@@ -1,10 +1,10 @@
 {
-    "versionCode":  112,
-    "versionName":  "1.5.17",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.5.17.apk",
-    "size":  2950732,
-    "md5":  "8b6d2d92dba882f528251e6e6cae11d1",
+    "versionCode":  113,
+    "versionName":  "1.5.18",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.5.18.apk",
+    "size":  3028817,
+    "md5":  "fd70e9d9e3c6578aa3979cd4b88c1de1",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.5.17 更新：轻量优化点击回弹、收藏爱心、多选勾选、统计数字、触点波纹与音乐首页骨架屏；播放选源、下载和收藏逻辑保持不变。"
+    "changelog":  "1.5.18 更新：音乐与视频控制区改成通知栏式玻璃卡片，封面、进度条和播放按钮更清爽；播放选源、下载、收藏和续播逻辑保持不变。"
 }
