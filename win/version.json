@@ -1,10 +1,10 @@
 {
-    "version":  "1.0.5",
-    "versionName":  "1.0.5",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Setup-1.0.5.exe",
-    "portableUrl":  "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Portable-1.0.5.exe",
-    "size":  81917384,
-    "sha256":  "53ee76211d3cbd56b9eec42df9576c96c30f42b7ac5f77dd584ebdc9288293c5",
+    "version":  "1.6.6",
+    "versionName":  "1.6.6",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Setup-1.6.6.exe",
+    "portableUrl":  "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Portable-1.6.6.exe",
+    "size":  83691861,
+    "sha256":  "215344df3d8815d6b2051c25983e83fc2d8fb98546bf0e74b264556dc69e33a2",
     "force":  false,
-    "changelog":  "1.0.5 更新：①与手机版同步，移除纯成人采集源 155资源、玉兔资源、豆豆资源；②移除成人内容过滤规则，不再按片名/分类拦截内容；③源列表清理后其余内置影视源均可正常搜索与播放"
+    "changelog":  "1.6.6 更新：①电脑版与手机版 1.6.6 前端对齐，入场动效只在整块出现时播一次、骨架扫光平滑匀速、骨架换真内容整行淡入，消除一闪一闪；②新增动效模块与猫咪插画资源，电影/音乐/播放器页面同步手机端新版布局；③补齐桌面桥接能力（通知设置、音乐历史、订阅导入、影视过滤等），不再出现“暂未实现”提示"
 }
