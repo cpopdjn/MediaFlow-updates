@@ -1,10 +1,10 @@
 {
-    "versionCode":  113,
-    "versionName":  "1.5.18",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.5.18.apk",
-    "size":  3028817,
-    "md5":  "fd70e9d9e3c6578aa3979cd4b88c1de1",
+    "versionCode":  114,
+    "versionName":  "1.5.19",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.5.19.apk",
+    "size":  3049455,
+    "md5":  "5ecea806bd9c9b736f14f789739264eb",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.5.18 更新：音乐与视频控制区改成通知栏式玻璃卡片，封面、进度条和播放按钮更清爽；播放选源、下载、收藏和续播逻辑保持不变。"
+    "changelog":  "1.5.19 更新：音乐播放页两套样式可自由切换（记录控件卡片样式 / 大唱片样式），右上角按钮一键切换并记住选择；退出 App、划掉任务后通知栏媒体控件继续保留，点开直接回到播放页；播放选源、下载、收藏和续播逻辑保持不变。"
 }
