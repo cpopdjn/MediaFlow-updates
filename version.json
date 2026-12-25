@@ -1,10 +1,10 @@
 {
-    "versionCode":  114,
-    "versionName":  "1.5.19",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.5.19.apk",
-    "size":  3049455,
-    "md5":  "5ecea806bd9c9b736f14f789739264eb",
-    "downloadReferer":  "https://github.com/",
-    "force":  false,
-    "changelog":  "1.5.19 更新：音乐播放页两套样式可自由切换（记录控件卡片样式 / 大唱片样式），右上角按钮一键切换并记住选择；退出 App、划掉任务后通知栏媒体控件继续保留，点开直接回到播放页；播放选源、下载、收藏和续播逻辑保持不变。"
+    "versionCode": 115,
+    "versionName": "1.5.20",
+    "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.5.20.apk",
+    "size": 3070018,
+    "md5": "b9d24e38fa49e40c0c394ce636f4f1fa",
+    "downloadReferer": "https://github.com/",
+    "force": false,
+    "changelog": "1.5.20 更新：手机系统通知栏媒体卡片实时显示当前歌词行（标题为歌名、副标题为歌手，封面与进度条保留），退出 App 或划掉任务后仍可在通知栏看歌词并控制播放；音乐播放页两套样式可自由切换（记录控件卡片样式 / 大唱片样式），唱片样式恢复歌词显示，右上角按钮一键切换并记住选择；播放选源、下载、收藏和续播逻辑保持不变。"
 }
