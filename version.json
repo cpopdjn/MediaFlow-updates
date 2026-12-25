@@ -1,10 +1,10 @@
 {
-    "versionCode":  111,
-    "versionName":  "1.5.16",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.5.16.apk",
-    "size":  2782282,
-    "md5":  "b6c72adc8ead541fa58021bbc8775564",
+    "versionCode":  112,
+    "versionName":  "1.5.17",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.5.17.apk",
+    "size":  2950732,
+    "md5":  "8b6d2d92dba882f528251e6e6cae11d1",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.5.16 更新：播放体验更安静。音乐拦截 VIP 试听、搜索免费完整版、自动切换音源，以及视频解析线路、自动换源等后台处理不再反复弹窗；自动处理逻辑和播放速度保持不变。真正找不到可播放来源时仍会明确提示，收藏、锁屏等手动操作反馈不受影响。播放页返回继续保持原页原位置，不刷新来源。"
+    "changelog":  "1.5.17 更新：轻量优化点击回弹、收藏爱心、多选勾选、统计数字、触点波纹与音乐首页骨架屏；播放选源、下载和收藏逻辑保持不变。"
 }
