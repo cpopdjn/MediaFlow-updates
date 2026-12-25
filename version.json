@@ -1,10 +1,10 @@
 {
-    "versionCode":  118,
-    "versionName":  "1.5.23",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.5.23.apk",
+    "versionCode":  119,
+    "versionName":  "1.5.24",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.5.24.apk",
     "size":  3074261,
-    "md5":  "cbb24d3283b42faae20789eba469083c",
+    "md5":  "6df61f9ac87bf95662e549b6875bec13",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.5.23更新：修复通知栏播放卡不显示的根因——之前只在下载时才申请通知权限，听歌时从没弹过授权框。现在打开 App 会主动请求一次通知权限；下载等操作前也会再次引导，若曾选择“不允许且不再询问”，会弹窗引导到系统通知设置手动开启。授权后即可在通知栏和锁屏看到封面、歌词、进度和播放控制。播放选源、下载、收藏和续播逻辑保持不变。"
+    "changelog":  "1.5.24更新：继续修通知权限。上一版只在打开 App 时请求一次，若被系统记成“不再询问”就不会再弹。现在听歌播放时会再检测：没问过会补弹授权框；已被永久关闭则每个版本最多提示一次，点“去设置”直接跳到本应用通知开关页。下载前的权限引导也保留。授权后通知栏媒体卡、歌词、进度和下载进度才能显示。"
 }
