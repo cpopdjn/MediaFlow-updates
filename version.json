@@ -1,10 +1,10 @@
 {
-    "versionCode":  119,
-    "versionName":  "1.5.24",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.5.24.apk",
-    "size":  3074261,
-    "md5":  "6df61f9ac87bf95662e549b6875bec13",
+    "versionCode":  132,
+    "versionName":  "1.6.6",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.6.6.apk",
+    "size":  3263571,
+    "md5":  "33534f99dbdeeb0be0d2cd7f049c6292",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.5.24更新：继续修通知权限。上一版只在打开 App 时请求一次，若被系统记成“不再询问”就不会再弹。现在听歌播放时会再检测：没问过会补弹授权框；已被永久关闭则每个版本最多提示一次，点“去设置”直接跳到本应用通知开关页。下载前的权限引导也保留。授权后通知栏媒体卡、歌词、进度和下载进度才能显示。"
+    "changelog":  "1.6.6：动效去闪烁——入场动画只在整块出现时播一次，列表与卡片不再重播模糊淡入，消除一闪一闪；骨架扫光放慢压暗、改成平滑匀速；骨架换成真内容时整行淡入一次，不再硬切。"
 }
