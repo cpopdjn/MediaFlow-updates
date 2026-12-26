@@ -1,12 +1,18 @@
 {
-  "version": "1.6.7",
-  "versionName": "1.6.7",
-  "url": "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Setup-1.6.7.exe",
-  "portableUrl": "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Portable-1.6.7.exe",
-  "size": 83706290,
-  "sha256": "aa0ab2194400c83eab15c364c65719191f6efa31f469130b08cd52b3b36ba184",
-  "portableSize": 83500176,
-  "portableSha256": "90f25aef0e1ac4d5cf6f6a5bc40971d937adc8ddd9b9dbba12b8e8ed0fee38d8",
+  "version": "1.6.9",
+  "versionName": "1.6.9",
+  "url": [
+    "  uploading MediaFlow-Setup-1.6.9.exe (79.8 MB) ...",
+    "  http 201",
+    "https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.9/MediaFlow-Setup-1.6.9.exe"
+  ],
+  "portableUrl": [
+    "  uploading MediaFlow-Portable-1.6.9.exe (79.6 MB) ...",
+    "  http 201",
+    "https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.9/MediaFlow-Portable-1.6.9.exe"
+  ],
+  "size": 83707741,
+  "sha256": "5f9168d78b75ca6f4b0dffd74bce1631538805d7d13236671285b91668cf45cc",
   "force": false,
-  "changelog": "1.6.7 更新：①与手机版 1.6.7 前端同步，新增通知权限状态行与再次申请入口，系统支持通知时显示“已开启”，不可用时一键打开 Windows 通知设置，不再停在“演示模式”；②音乐页接入与首页一致的动效体系与扫光骨架屏，封面、歌词、播放列表加载时显示骨架而非空白，卡片入场与切换带过渡；③修复通知卡总开关传入 '0' 时被误判为开启的问题"
+  "changelog": "1.6.9: true fullscreen covering taskbar; bottom nav full-width docked bar; content fills screen; fix empty home/category lists with whole-site fallback."
 }
