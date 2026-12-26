@@ -1,10 +1,10 @@
 {
-  "version": "1.6.9",
-  "versionName": "1.6.9",
-  "url": "https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.9/MediaFlow-Setup-1.6.9.exe",
-  "portableUrl": "https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.9/MediaFlow-Portable-1.6.9.exe",
-  "size": 83707741,
-  "sha256": "5f9168d78b75ca6f4b0dffd74bce1631538805d7d13236671285b91668cf45cc",
+  "version": "1.6.10",
+  "versionName": "1.6.10",
+  "url": "https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.10/MediaFlow-Setup-1.6.10.exe",
+  "portableUrl": "https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.10/MediaFlow-Portable-1.6.10.exe",
+  "size": 83733734,
+  "sha256": "2795b471879909d2902bbda953e5f18f5e6a66dedf09e0347e78688d6743afbf",
   "force": false,
-  "changelog": "1.6.9: true fullscreen covering taskbar; bottom nav full-width docked bar; content fills screen; fix empty home/category lists with whole-site fallback."
+  "changelog": "1.6.10: 播放器全屏真正铺满全屏盖住任务栏（支持按钮/F11/Ctrl+Enter 进入、Esc 或再点退出）；修复倍速/画质/线路/选集/更多按钮点了没反应、弹窗叠层挡点击、隐藏按钮误触；操作新增可见提示；返回按钮正常关闭播放窗口。"
 }
