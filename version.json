@@ -1,10 +1,10 @@
 {
-    "versionCode":  132,
-    "versionName":  "1.6.6",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.6.6.apk",
-    "size":  3263571,
-    "md5":  "33534f99dbdeeb0be0d2cd7f049c6292",
+    "versionCode":  133,
+    "versionName":  "1.6.7",
+    "url":  "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.6.7.apk",
+    "size":  3333525,
+    "md5":  "4f545a7dfe5160437c45043e2251b123",
     "downloadReferer":  "https://github.com/",
     "force":  false,
-    "changelog":  "1.6.6：动效去闪烁——入场动画只在整块出现时播一次，列表与卡片不再重播模糊淡入，消除一闪一闪；骨架扫光放慢压暗、改成平滑匀速；骨架换成真内容时整行淡入一次，不再硬切。"
+    "changelog":  "1.6.7：通知权限改为进入 App 主动申请，Android 13 及以上不再静默错过弹窗，被拒后可在通知设置里一键再申请或直达系统设置；音乐播放页接入首页同套动效体系与扫光骨架屏，封面、歌词、列表加载不再空白转圈；更新包在安装成功后自动清理残留安装包与临时下载文件，避免长期占用存储。"
 }
