@@ -1,10 +1,12 @@
 {
-    "version":  "1.6.6",
-    "versionName":  "1.6.6",
-    "url":  "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Setup-1.6.6.exe",
-    "portableUrl":  "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Portable-1.6.6.exe",
-    "size":  83691861,
-    "sha256":  "215344df3d8815d6b2051c25983e83fc2d8fb98546bf0e74b264556dc69e33a2",
-    "force":  false,
-    "changelog":  "1.6.6 更新：①电脑版与手机版 1.6.6 前端对齐，入场动效只在整块出现时播一次、骨架扫光平滑匀速、骨架换真内容整行淡入，消除一闪一闪；②新增动效模块与猫咪插画资源，电影/音乐/播放器页面同步手机端新版布局；③补齐桌面桥接能力（通知设置、音乐历史、订阅导入、影视过滤等），不再出现“暂未实现”提示"
+  "version": "1.6.7",
+  "versionName": "1.6.7",
+  "url": "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Setup-1.6.7.exe",
+  "portableUrl": "https://cpopdjn.github.io/MediaFlow-updates/win/MediaFlow-Portable-1.6.7.exe",
+  "size": 83706290,
+  "sha256": "aa0ab2194400c83eab15c364c65719191f6efa31f469130b08cd52b3b36ba184",
+  "portableSize": 83500176,
+  "portableSha256": "90f25aef0e1ac4d5cf6f6a5bc40971d937adc8ddd9b9dbba12b8e8ed0fee38d8",
+  "force": false,
+  "changelog": "1.6.7 更新：①与手机版 1.6.7 前端同步，新增通知权限状态行与再次申请入口，系统支持通知时显示“已开启”，不可用时一键打开 Windows 通知设置，不再停在“演示模式”；②音乐页接入与首页一致的动效体系与扫光骨架屏，封面、歌词、播放列表加载时显示骨架而非空白，卡片入场与切换带过渡；③修复通知卡总开关传入 '0' 时被误判为开启的问题"
 }
