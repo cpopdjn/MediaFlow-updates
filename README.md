@@ -1,2 +1,26 @@
-# MediaFlow-updates
-MediaFlow Android update metadata and release APKs
+# 声幕·Aria（MediaFlow）官方下载与更新
+
+本仓库提供 **声幕·Aria** 安卓手机版与 Windows 电脑版的最新安装包直链下载，以及 App 内的自动更新源。
+
+👉 **[前往 Releases 页面查看全部正式版本下载链接](https://github.com/cpopdjn/MediaFlow-updates/releases)**
+
+## 📥 最新版本直接下载
+
+### 安卓手机版（当前最新：1.6.18）
+- **[点击下载 MediaFlow-1.6.18.apk](https://github.com/cpopdjn/MediaFlow-updates/releases/download/android-v1.6.18/MediaFlow-1.6.18.apk)**
+- 备用直链：[Pages 国内下载通道](https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.6.18.apk)
+
+### Windows 电脑版（当前最新：1.6.10）
+- **[点击下载安装版 MediaFlow-Setup-1.6.10.exe（推荐）](https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.10/MediaFlow-Setup-1.6.10.exe)**
+- [便携免安装版 MediaFlow-Portable-1.6.10.exe](https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.10/MediaFlow-Portable-1.6.10.exe)
+
+## 📂 目录结构说明
+| 路径 | 用途说明 |
+| --- | --- |
+| `MediaFlow-1.6.18.apk` | 当前线上最新的安卓安装包（手机 App 自动更新直接读取此文件） |
+| `version.json` | 安卓端 App 内「检查更新」的配置文件 |
+| `win/version.json` | Windows 电脑端 App 内「检查更新」的配置文件 |
+| `old-apk/` | 历史旧版安卓 APK 归档目录（已淘汰版本仅作留存备份，新用户请勿下载） |
+| `old-win/` | 历史旧版电脑安装包归档目录（仅作留存备份） |
+
+> 提示：安装新版本会覆盖旧版本，应用数据与收藏记录会自动保留。一般无需手动下载历史旧版安装包。
