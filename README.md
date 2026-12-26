@@ -6,9 +6,9 @@
 
 ## 📥 最新版本直接下载
 
-### 安卓手机版（当前最新：1.6.18）
-- **[点击下载 MediaFlow-1.6.18.apk](https://github.com/cpopdjn/MediaFlow-updates/releases/download/android-v1.6.18/MediaFlow-1.6.18.apk)**
-- 备用直链：[Pages 国内下载通道](https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.6.18.apk)
+### 安卓手机版（当前最新：1.6.19）
+- **[点击下载 MediaFlow-1.6.19.apk](https://github.com/cpopdjn/MediaFlow-updates/releases/download/android-v1.6.19/MediaFlow-1.6.19.apk)**
+- 备用直链：[Pages 国内下载通道](https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.6.19.apk)
 
 ### Windows 电脑版（当前最新：1.6.10）
 - **[点击下载安装版 MediaFlow-Setup-1.6.10.exe（推荐）](https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.10/MediaFlow-Setup-1.6.10.exe)**
@@ -17,10 +17,11 @@
 ## 📂 目录结构说明
 | 路径 | 用途说明 |
 | --- | --- |
-| `MediaFlow-1.6.18.apk` | 当前线上最新的安卓安装包（手机 App 自动更新直接读取此文件） |
-| `version.json` | 安卓端 App 内「检查更新」的配置文件 |
+| `MediaFlow-1.6.19.apk` | 当前线上最新的安卓安装包（手机 App 自动更新直接读取此文件） |
+| `MediaFlow-1.6.18.apk` | 上一个安卓正式版安装包（保留在主目录，便于直接回退） |
+| `version.json` | 安卓端 App 内「检查更新」的配置文件（版本号、下载地址、体积、MD5、更新说明） |
 | `win/version.json` | Windows 电脑端 App 内「检查更新」的配置文件 |
 | `old-apk/` | 历史旧版安卓 APK 归档目录（已淘汰版本仅作留存备份，新用户请勿下载） |
 | `old-win/` | 历史旧版电脑安装包归档目录（仅作留存备份） |
 
-> 提示：安装新版本会覆盖旧版本，应用数据与收藏记录会自动保留。一般无需手动下载历史旧版安装包。
+> 提示：安装新版本会覆盖旧版本，应用数据与收藏记录会自动保留。一般无需手动下载历史旧版安装包；历史版本均完整保留在 `old-apk/`、`old-win/` 与 Releases 页面中，只做留档、不会删除。
