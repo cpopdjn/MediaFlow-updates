@@ -1,16 +1,8 @@
 {
   "version": "1.6.9",
   "versionName": "1.6.9",
-  "url": [
-    "  uploading MediaFlow-Setup-1.6.9.exe (79.8 MB) ...",
-    "  http 201",
-    "https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.9/MediaFlow-Setup-1.6.9.exe"
-  ],
-  "portableUrl": [
-    "  uploading MediaFlow-Portable-1.6.9.exe (79.6 MB) ...",
-    "  http 201",
-    "https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.9/MediaFlow-Portable-1.6.9.exe"
-  ],
+  "url": "https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.9/MediaFlow-Setup-1.6.9.exe",
+  "portableUrl": "https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.9/MediaFlow-Portable-1.6.9.exe",
   "size": 83707741,
   "sha256": "5f9168d78b75ca6f4b0dffd74bce1631538805d7d13236671285b91668cf45cc",
   "force": false,
