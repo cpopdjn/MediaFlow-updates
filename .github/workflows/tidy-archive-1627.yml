@@ -1,0 +1,72 @@
+name: tidy-archive-1627
+on:
+  push:
+    paths: [".github/workflows/tidy-archive-1627.yml"]
+permissions:
+  contents: write
+jobs:
+  tidy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Archive old APKs and update docs
+        run: |
+          set -e
+          python3 - << 'PY'
+          import json
+          v=json.load(open("version.json",encoding="utf-8-sig"))
+          assert v["versionName"]=="1.6.27", v
+          w=json.load(open("win/version.json",encoding="utf-8-sig"))
+          assert w["versionName"]=="1.6.27", w
+          PY
+          git mv MediaFlow-1.6.25.apk "历史安装包/android/MediaFlow-1.6.25.apk"
+          git mv MediaFlow-1.6.26.apk "历史安装包/android/MediaFlow-1.6.26.apk"
+          python3 - << 'PY'
+          import os,re
+          s=open("README.md",encoding="utf-8").read()
+          s=s.replace("### 安卓手机版（当前最新：1.6.25）\n- **[点击下载 MediaFlow-1.6.25.apk](https://github.com/cpopdjn/MediaFlow-updates/releases/download/android-v1.6.25/MediaFlow-1.6.25.apk)**\n- 备用直链：[Pages 国内下载通道](https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.6.25.apk)",
+          "### 安卓手机版（当前最新：1.6.27）\n- **[点击下载 MediaFlow-1.6.27.apk（Pages 直链）](https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.6.27.apk)**\n- 说明：安卓 1.6.27 暂未发布到 Releases，以上 Pages 直链即官方下载通道，App 内自动更新也走此链。")
+          s=s.replace("### Windows 电脑版（当前最新：1.6.10）\n- **[点击下载安装版 MediaFlow-Setup-1.6.10.exe（推荐）](https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.10/MediaFlow-Setup-1.6.10.exe)**\n- [便携免安装版 MediaFlow-Portable-1.6.10.exe](https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.10/MediaFlow-Portable-1.6.10.exe)",
+          "### Windows 电脑版（当前最新：1.6.27）\n- **[点击下载安装版 MediaFlow-Setup-1.6.27.exe（推荐）](https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.27/MediaFlow-Setup-1.6.27.exe)**\n- [便携免安装版 MediaFlow-Portable-1.6.27.exe](https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.27/MediaFlow-Portable-1.6.27.exe)")
+          s=s.replace("| `MediaFlow-1.6.25.apk` | 当前线上最新的安卓安装包（根目录只保留最新版，手机 App 自动更新直接读取此文件） |",
+          "| `MediaFlow-1.6.27.apk` | 当前线上最新的安卓安装包（根目录只保留最新版，手机 App 自动更新直接读取此文件） |\n| `历史安装包/android/MediaFlow-1.6.26.apk` | Android 历史版本（已归档到 历史安装包/android/） |\n| `历史安装包/android/MediaFlow-1.6.25.apk` | Android 历史版本（已归档到 历史安装包/android/） |")
+          assert "1.6.27.apk" in s and "win-v1.6.27" in s and "android-v1.6.25" not in s
+          open("README.md","w",encoding="utf-8").write(s)
+          c=open("CHANGELOG.md",encoding="utf-8").read()
+          entries="""## 安卓 1.6.27（versionCode 153）
+          1.6.27：修复播放页找不到当前播放源标记的问题——底部线路按钮显示真实源名、播放源面板正确勾上“使用中”；进片未带出源身份时会按正在播的真实地址自动比对认领（只补查不抢手动换源），单源记录不再丢弃源身份
+
+          ## Windows 1.6.27
+          同步手机 1.6.27：底栏显示当前源名、点开直达播放源列表并标 ✓ 当前源、跨源切换；修复大列表选集/线路为空；修复热门音乐演示曲改为真实热榜；电脑大屏铺满与 F11/F/方向键/空格/Esc 快捷键适配。
+
+          ## 安卓 1.6.26（versionCode 152）
+          1.6.26：底部「线路」按钮常驻显示当前播放源名和线路序号（如「飞飞资源 · 1/2」，名字过长自动省略不挤压其它按钮），手动换源即时更新；当前源所有线路都播不出、自动跨站兜底接管时，同步更新当前源标记并弹提示告知换到了哪个源。仅在换源/换线时更新文字，不增加后台请求或定时器。
+
+          ## 安卓 1.6.25（versionCode 151）
+          1.6.25修「更多 → 播放源」点击切换源完全没反应：换源流程里提示函数写错作用域（写了 mf3 里的 toast，而主脚本只有 nativeToast），一弹提示就报错中断且被空 catch 吞掉，导致请求详情和换源起播根本没执行。现已全部改回 nativeToast，失败/异常也会明确弹提示，切换后源列表勾选状态同步刷新，保持同一集与进度。
+
+          """
+          if "安卓 1.6.27" not in c:
+              c=c.replace("# 更新记录（CHANGELOG）\n\n","# 更新记录（CHANGELOG）\n\n"+entries,1)
+          open("CHANGELOG.md","w",encoding="utf-8").write(c)
+          d="历史安装包/android"
+          files=[f for f in os.listdir(d) if f.endswith(".apk")]
+          def key(f):
+              m=re.search(r"(\d+)\.(\d+)\.(\d+)",f)
+              return tuple(int(x) for x in m.groups()) if m else (0,0,0)
+          files.sort(key=key)
+          total=sum(os.path.getsize(os.path.join(d,f)) for f in files)
+          lines=[f"# 历史安卓 APK 清单（历史安装包/android/）\n\n共 {len(files)} 个 APK，合计约 {total/1048576:.1f} MiB。仅作留档备份，新用户请下载根目录最新版或前往 Releases。\n\n| 文件 | 体积 |\n| --- | ---: |"]
+          for f in files:
+              lines.append(f"| `{f}` | {os.path.getsize(os.path.join(d,f))/1048576:.2f} MiB |")
+          lines.append("\n注：本清单为归档目录的实际文件列表；版本不连续表示中间版本未归档到此处，可能只存在于 Releases 或未保留。\n")
+          open(os.path.join(d,"INDEX.md"),"w",encoding="utf-8").write("\n".join(lines))
+          print("docs updated",len(files))
+          PY
+          rm .github/workflows/tidy-archive-1627.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "chore: archive 1.6.25/1.6.26 APKs, update README/CHANGELOG/INDEX to 1.6.27"
+          git push
