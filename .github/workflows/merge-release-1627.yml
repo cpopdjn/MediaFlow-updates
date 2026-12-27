@@ -1,0 +1,59 @@
+name: merge-release-1627
+on:
+  push:
+    paths: [".github/workflows/merge-release-1627.yml"]
+permissions:
+  contents: write
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Merge Android and Windows into one release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          python3 - << 'PY'
+          import json
+          v=json.load(open("version.json",encoding="utf-8-sig")); assert v["versionName"]=="1.6.27"
+          w=json.load(open("win/version.json",encoding="utf-8-sig")); assert w["versionName"]=="1.6.27"
+          notes=f"""## 声幕·Aria 1.6.27（安卓 + Windows）
+
+          ### 安卓手机版 1.6.27
+          {v['changelog']}
+
+          下载下方 MediaFlow-1.6.27.apk 安装即可，覆盖安装保留数据。App 内自动更新走 Pages 直链。
+
+          ### Windows 电脑版 1.6.27
+          {w['changelog']}
+
+          下载下方 MediaFlow-Setup-1.6.27.exe 安装（推荐），或 MediaFlow-Portable-1.6.27.exe 便携免安装版。
+          """
+          open("/tmp/notes.md","w",encoding="utf-8").write(notes)
+          PY
+          mkdir -p /tmp/winassets
+          gh release download win-v1.6.27 --pattern "MediaFlow-Setup-1.6.27.exe" --pattern "MediaFlow-Portable-1.6.27.exe" --dir /tmp/winassets
+          ls -lh /tmp/winassets MediaFlow-1.6.27.apk
+          if gh release view v1.6.27 >/dev/null 2>&1; then echo "combined exists"; else gh release create v1.6.27 MediaFlow-1.6.27.apk /tmp/winassets/MediaFlow-Setup-1.6.27.exe /tmp/winassets/MediaFlow-Portable-1.6.27.exe --title "声幕·Aria 1.6.27" --notes-file /tmp/notes.md --latest; fi
+          gh release view v1.6.27 --json assets --jq '.assets[].name'
+          python3 - << 'PY'
+          import json
+          w=json.load(open("win/version.json",encoding="utf-8-sig"))
+          w["url"]="https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.6.27/MediaFlow-Setup-1.6.27.exe"
+          w["portableUrl"]="https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.6.27/MediaFlow-Portable-1.6.27.exe"
+          open("win/version.json","w",encoding="utf-8").write(json.dumps(w,ensure_ascii=False))
+          s=open("README.md",encoding="utf-8").read()
+          s=s.replace("releases/download/android-v1.6.27/","releases/download/v1.6.27/")
+          s=s.replace("releases/download/win-v1.6.27/","releases/download/v1.6.27/")
+          assert "android-v1.6.27" not in s and "win-v1.6.27" not in s and "releases/download/v1.6.27/MediaFlow-1.6.27.apk" in s
+          open("README.md","w",encoding="utf-8").write(s)
+          PY
+          gh release delete android-v1.6.27 --yes --cleanup-tag || true
+          gh release delete win-v1.6.27 --yes --cleanup-tag || true
+          rm .github/workflows/merge-release-1627.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "docs: point downloads to combined v1.6.27 release"
+          git push
