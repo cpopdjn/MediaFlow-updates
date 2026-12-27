@@ -1,6 +1,6 @@
-# 历史安卓 APK清单（old-apk/）
+# 历史安卓 APK 清单（历史安装包/android/）
 
-共 94 个文件，合计约 130.6 MiB。仅作留档备份，新用户请下载根目录最新版或前往 Releases。
+共 100 个 APK，合计约 150.7 MiB。仅作留档备份，新用户请下载根目录最新版或前往 Releases。
 
 | 文件 | 体积 |
 | --- | ---: |
@@ -98,5 +98,11 @@
 | `MediaFlow-1.6.6.apk` | 3.11 MiB |
 | `MediaFlow-1.6.7.apk` | 3.18 MiB |
 | `MediaFlow-1.6.8.apk` | 3.19 MiB |
+| `MediaFlow-1.6.18.apk` | 3.21 MiB |
+| `MediaFlow-1.6.19.apk` | 3.21 MiB |
+| `MediaFlow-1.6.23.apk` | 3.28 MiB |
+| `MediaFlow-1.6.24.apk` | 3.48 MiB |
+| `MediaFlow-1.6.25.apk` | 3.48 MiB |
+| `MediaFlow-1.6.26.apk` | 3.48 MiB |
 
 注：本清单为归档目录的实际文件列表；版本不连续表示中间版本未归档到此处，可能只存在于 Releases 或未保留。

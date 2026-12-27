@@ -6,18 +6,20 @@
 
 ## 📥 最新版本直接下载
 
-### 安卓手机版（当前最新：1.6.25）
-- **[点击下载 MediaFlow-1.6.25.apk](https://github.com/cpopdjn/MediaFlow-updates/releases/download/android-v1.6.25/MediaFlow-1.6.25.apk)**
-- 备用直链：[Pages 国内下载通道](https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.6.25.apk)
+### 安卓手机版（当前最新：1.6.27）
+- **[点击下载 MediaFlow-1.6.27.apk（Pages 直链）](https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.6.27.apk)**
+- 说明：安卓 1.6.27 暂未发布到 Releases，以上 Pages 直链即官方下载通道，App 内自动更新也走此链。
 
-### Windows 电脑版（当前最新：1.6.10）
-- **[点击下载安装版 MediaFlow-Setup-1.6.10.exe（推荐）](https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.10/MediaFlow-Setup-1.6.10.exe)**
-- [便携免安装版 MediaFlow-Portable-1.6.10.exe](https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.10/MediaFlow-Portable-1.6.10.exe)
+### Windows 电脑版（当前最新：1.6.27）
+- **[点击下载安装版 MediaFlow-Setup-1.6.27.exe（推荐）](https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.27/MediaFlow-Setup-1.6.27.exe)**
+- [便携免安装版 MediaFlow-Portable-1.6.27.exe](https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.27/MediaFlow-Portable-1.6.27.exe)
 
 ## 📂 目录结构说明
 | 路径 | 用途说明 |
 | --- | --- |
-| `MediaFlow-1.6.25.apk` | 当前线上最新的安卓安装包（根目录只保留最新版，手机 App 自动更新直接读取此文件） |
+| `MediaFlow-1.6.27.apk` | 当前线上最新的安卓安装包（根目录只保留最新版，手机 App 自动更新直接读取此文件） |
+| `历史安装包/android/MediaFlow-1.6.26.apk` | Android 历史版本（已归档到 历史安装包/android/） |
+| `历史安装包/android/MediaFlow-1.6.25.apk` | Android 历史版本（已归档到 历史安装包/android/） |
 | `历史安装包/android/MediaFlow-1.6.24.apk` | Android 历史版本（已归档到 历史安装包/android/） |
 | `历史安装包/android/MediaFlow-1.6.23.apk` | Android 历史版本（已归档到 历史安装包/android/） |
 | `历史安装包/android/MediaFlow-1.6.19.apk` | Android 历史版本（已归档到 历史安装包/android/） |
