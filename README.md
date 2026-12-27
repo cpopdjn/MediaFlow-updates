@@ -7,7 +7,7 @@
 ## 📥 最新版本直接下载
 
 ### 安卓手机版（当前最新：1.6.25）
-- **[点击下载 MediaFlow-1.6.25.apk](https://github.com/cpopdjn/MediaFlow-updates/releases/download/android-v1.6.23/MediaFlow-1.6.25.apk)**
+- **[点击下载 MediaFlow-1.6.25.apk](https://github.com/cpopdjn/MediaFlow-updates/releases/download/android-v1.6.25/MediaFlow-1.6.25.apk)**
 - 备用直链：[Pages 国内下载通道](https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.6.25.apk)
 
 ### Windows 电脑版（当前最新：1.6.10）
