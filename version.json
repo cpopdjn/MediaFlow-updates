@@ -1,10 +1,10 @@
 {
-  "versionCode": 155,
-  "versionName": "1.6.29",
-  "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.6.29.apk",
-  "size": 3821110,
-  "md5": "fed7f19e5082031e734913761eddbd98",
+  "versionCode": 156,
+  "versionName": "1.6.30",
+  "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.6.30.apk",
+  "size": 3702326,
+  "md5": "472d588baa01bfa73c35beae58792941",
   "downloadReferer": "https://github.com/",
   "force": false,
-  "changelog": "1.6.29：图标全幅铺满修正（去掉外圈黑底），品牌更名「流·影」并换全新图标"
+  "changelog": "1.6.30：修复图标被放大裁切问题，完整图标刚好填满图标框、无黑边；名称「流·影」"
 }
