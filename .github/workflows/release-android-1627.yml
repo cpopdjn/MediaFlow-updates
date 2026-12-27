@@ -1,0 +1,36 @@
+name: release-android-1627
+on:
+  push:
+    paths: [".github/workflows/release-android-1627.yml"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create Android 1.6.27 release and update README
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          python3 - << 'PY'
+          import json
+          v=json.load(open("version.json",encoding="utf-8-sig"))
+          assert v["versionName"]=="1.6.27", v
+          open("/tmp/notes.md","w",encoding="utf-8").write("## 安卓 1.6.27（versionCode 153）\n\n"+v["changelog"]+"\n\n下载下方 MediaFlow-1.6.27.apk 安装即可，覆盖安装保留数据。App 内自动更新走 Pages 直链。\n")
+          PY
+          if gh release view android-v1.6.27 >/dev/null 2>&1; then echo "release exists"; else gh release create android-v1.6.27 MediaFlow-1.6.27.apk --title "安卓 1.6.27" --notes-file /tmp/notes.md; fi
+          python3 - << 'PY'
+          s=open("README.md",encoding="utf-8").read()
+          s=s.replace("- **[点击下载 MediaFlow-1.6.27.apk（Pages 直链）](https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.6.27.apk)**\n- 说明：安卓 1.6.27 暂未发布到 Releases，以上 Pages 直链即官方下载通道，App 内自动更新也走此链。",
+          "- **[点击下载 MediaFlow-1.6.27.apk](https://github.com/cpopdjn/MediaFlow-updates/releases/download/android-v1.6.27/MediaFlow-1.6.27.apk)**\n- 备用直链：[Pages 国内下载通道](https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.6.27.apk)")
+          assert "android-v1.6.27" in s
+          open("README.md","w",encoding="utf-8").write(s)
+          PY
+          rm .github/workflows/release-android-1627.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "docs: point Android 1.6.27 download to Release"
+          git push
