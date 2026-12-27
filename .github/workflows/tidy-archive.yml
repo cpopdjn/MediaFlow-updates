@@ -19,11 +19,14 @@ jobs:
           mkdir -p "历史安装包/android" "历史安装包/windows"
           if [ -d old-apk ]; then git mv old-apk/* "历史安装包/android/"; fi
           if [ -d old-win ]; then git mv old-win/* "历史安装包/windows/"; fi
-          for f in MediaFlow-1.6.18.apk MediaFlow-1.6.19.apk; do
+          for f in MediaFlow-1.6.18.apk MediaFlow-1.6.19.apk MediaFlow-1.6.23.apk; do
             if [ -f "$f" ]; then git mv "$f" "历史安装包/android/"; fi
           done
           sed -i 's|old-apk/|历史安装包/android/|g; s|old-win/|历史安装包/windows/|g' README.md RELEASING.md CHANGELOG.md
-          sed -i 's|`MediaFlow-1.6.18.apk` | Android 1.6.18（上一版，保留作回退）|`历史安装包/android/MediaFlow-1.6.18.apk` | Android 1.6.18（已归档）|; s|`MediaFlow-1.6.19.apk` | Android 1.6.19（上一版，保留作回退）|`历史安装包/android/MediaFlow-1.6.19.apk` | Android 1.6.19（已归档）|' README.md
+          sed -i 's/当前最新：1.6.23/当前最新：1.6.24/; s/点击下载 MediaFlow-1.6.23.apk/点击下载 MediaFlow-1.6.24.apk/; s|/MediaFlow-1.6.23.apk)|/MediaFlow-1.6.24.apk)|g' README.md
+          perl -i -pe 's{`MediaFlow-1\.6\.(18|19|23)\.apk`}{`历史安装包/android/MediaFlow-1.6.$1.apk`}g' README.md
+          perl -i -pe 's/\| [^|]*\|\s*$/| Android 历史版本（已归档到 历史安装包\/android\/） |\n/ if /历史安装包\/android\/MediaFlow-1\.6\.(18|19|23)\.apk/' README.md
+          perl -i -pe '$_ = "| `MediaFlow-1.6.24.apk` | 当前线上最新的安卓安装包（根目录只保留最新版，手机 App 自动更新直接读取此文件） |\n" . $_ if /历史安装包\/android\/MediaFlow-1\.6\.23\.apk/ && !/1\.6\.24/' README.md
           rm .github/workflows/tidy-archive.yml
           echo "android count: $(ls -1 历史安装包/android | wc -l)"
           echo "windows count: $(ls -1 历史安装包/windows | wc -l)"
