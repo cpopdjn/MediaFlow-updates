@@ -7,5 +7,5 @@
 1.6.10: 播放器全屏真正铺满全屏盖住任务栏（支持按钮/F11/Ctrl+Enter 进入、Esc 或再点退出）；修复倍速/画质/线路/选集/更多按钮点了没反应、弹窗叠层挡点击、隐藏按钮误触；操作新增可见提示；返回按钮正常关闭播放窗口。
 
 ## 更早版本
-更早版本的更新说明见 [Releases 页面](https://github.com/cpopdjn/MediaFlow-updates/releases) 与提交历史；历史安装包清单见 `old-apk/INDEX.md`、`old-win/INDEX.md`。
+更早版本的更新说明见 [Releases 页面](https://github.com/cpopdjn/MediaFlow-updates/releases) 与提交历史；历史安装包清单见 `历史安装包/android/INDEX.md`、`历史安装包/windows/INDEX.md`。
 今后每次发版时，把 `version.json` / `win/version.json` 里的 changelog 同步追加到本文件顶部。
