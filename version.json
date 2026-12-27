@@ -1,10 +1,10 @@
 {
-  "versionCode": 154,
-  "versionName": "1.6.28",
-  "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.6.28.apk",
+  "versionCode": 155,
+  "versionName": "1.6.29",
+  "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.6.29.apk",
   "size": 3821110,
-  "md5": "f25e211ef8cb663cff499a13d8b14566",
+  "md5": "fed7f19e5082031e734913761eddbd98",
   "downloadReferer": "https://github.com/",
   "force": false,
-  "changelog": "1.6.28：更名「流·影」并启用全新图标；底栏源名直达选源列表、当前源标记与跨源切换修复，电脑端同步适配"
+  "changelog": "1.6.29：图标全幅铺满修正（去掉外圈黑底），品牌更名「流·影」并换全新图标"
 }
