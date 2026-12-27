@@ -1,10 +1,10 @@
 {
-  "versionCode": 152,
-  "versionName": "1.6.26",
-  "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.6.26.apk",
-  "size": 3649078,
-  "md5": "c86982fb0c00dc5b8d7e020625eda7bb",
+  "versionCode": 153,
+  "versionName": "1.6.27",
+  "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.6.27.apk",
+  "size": 3653174,
+  "md5": "52473d602d5a46e89be62c5f45165889",
   "downloadReferer": "https://github.com/",
   "force": false,
-  "changelog": "1.6.26：底部「线路」按钮常驻显示当前播放源名和线路序号（如「飞飞资源 · 1/2」，名字过长自动省略不挤压其它按钮），手动换源即时更新；当前源所有线路都播不出、自动跨站兜底接管时，同步更新当前源标记并弹提示告知换到了哪个源。仅在换源/换线时更新文字，不增加后台请求或定时器。"
+  "changelog": "1.6.27：修复播放页找不到当前播放源标记的问题——底部线路按钮显示真实源名、播放源面板正确勾上“使用中”；进片未带出源身份时会按正在播的真实地址自动比对认领（只补查不抢手动换源），单源记录不再丢弃源身份"
 }
