@@ -8,8 +8,8 @@
 
 安卓与 Windows 统一放在这一栏，哪个平台更新就替换哪个平台的链接，另一个平台不动。
 
-- **安卓手机版 1.6.27**：[点击下载 MediaFlow-1.6.27.apk](https://github.com/cpopdjn/MediaFlow-updates/releases/download/android-v1.6.27/MediaFlow-1.6.27.apk)（备用直链：[Pages 国内下载通道](https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.6.27.apk)）
-- **Windows 电脑版 1.6.27**：[点击下载安装版 MediaFlow-Setup-1.6.27.exe（推荐）](https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.27/MediaFlow-Setup-1.6.27.exe) / [便携免安装版 MediaFlow-Portable-1.6.27.exe](https://github.com/cpopdjn/MediaFlow-updates/releases/download/win-v1.6.27/MediaFlow-Portable-1.6.27.exe)
+- **安卓手机版 1.6.27**：[点击下载 MediaFlow-1.6.27.apk](https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.6.27/MediaFlow-1.6.27.apk)（备用直链：[Pages 国内下载通道](https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.6.27.apk)）
+- **Windows 电脑版 1.6.27**：[点击下载安装版 MediaFlow-Setup-1.6.27.exe（推荐）](https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.6.27/MediaFlow-Setup-1.6.27.exe) / [便携免安装版 MediaFlow-Portable-1.6.27.exe](https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.6.27/MediaFlow-Portable-1.6.27.exe)
 
 ## 📂 目录结构说明
 | 路径 | 用途说明 |
