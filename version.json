@@ -1,10 +1,10 @@
 {
-    "versionCode": 160,
-    "versionName": "1.7.3",
-    "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.7.3.apk",
-    "size": 3505718,
-    "md5": "92573b4aeb5e66ff5c80e4d5bc46e1aa",
-    "downloadReferer": "https://github.com/",
-    "force": false,
-    "changelog": "1.7.3：1）视频解析粘贴多条链接会自动换行：连贴成一串也能按链接逐条拆开，顺手去掉短链后面粘的分享文案数字，只有纯域名没有视频路径的链接会自动跳过、不占 30 条额度；2）视频号解析登录统一为腾讯元宝，去掉「视频号手机登录说明」等其它登录入口，登录一次长期有效，设置里保留清除登录。"
+  "versionCode": 160,
+  "versionName": "1.7.3",
+  "url": "https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.7.3/MediaFlow-1.7.3.apk",
+  "size": 3505718,
+  "md5": "92573b4aeb5e66ff5c80e4d5bc46e1aa",
+  "downloadReferer": "https://github.com/",
+  "force": false,
+  "changelog": "1.7.3：1）视频解析粘贴多条链接会自动换行：连贴成一串也能按链接逐条拆开，顺手去掉短链后面粘的分享文案数字，只有纯域名没有视频路径的链接会自动跳过、不占 30 条额度；2）视频号解析登录统一为腾讯元宝，去掉「视频号手机登录说明」等其它登录入口，登录一次长期有效，设置里保留清除登录。"
 }
