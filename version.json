@@ -1,10 +1,10 @@
 {
-  "versionCode": 156,
-  "versionName": "1.6.30",
-  "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.6.30.apk",
-  "size": 3702326,
-  "md5": "472d588baa01bfa73c35beae58792941",
+  "versionCode": 157,
+  "versionName": "1.7.0",
+  "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.7.0.apk",
+  "size": 3718710,
+  "md5": "7d71a2f44e6fbffabb61b9035820de87",
   "downloadReferer": "https://github.com/",
   "force": false,
-  "changelog": "1.6.30：修复图标被放大裁切问题，完整图标刚好填满图标框、无黑边；名称「流·影」"
+  "changelog": "1.7.0：1）视频解析最小补强：修稳原有解析链，视频号元宝解析优化参数与提示，B站/快手/小红书增加清晰度候选与原画质优先；2）视频号登录傻瓜化：视频解析页顶部加元宝登录入口卡、实时显示登录状态，登录页带中文步骤提示、修好跳转微信/QQ并自动保存登录；3）音乐补源与音质：新增QQ音乐整曲通道与酷我320k高音质通道，网易VIP/无版权歌自动跨平台找同名完整曲（实测非试听才播），歌词兼容QQ解码；4）影视动漫源盘活：停用2个假源/死源（最大资源、旺旺），分类检索线程与动漫分类匹配优化、减少串分类；图标与名称「流·影」保持1.6.30原样未动"
 }
