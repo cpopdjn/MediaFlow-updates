@@ -1,10 +1,10 @@
 {
-    "versionCode": 159,
-    "versionName": "1.7.2",
-    "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.7.2.apk",
+    "versionCode": 160,
+    "versionName": "1.7.3",
+    "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.7.3.apk",
     "size": 3505718,
-    "md5": "2f1c5cfa60ee9de8e4b72754db33a559",
+    "md5": "92573b4aeb5e66ff5c80e4d5bc46e1aa",
     "downloadReferer": "https://github.com/",
     "force": false,
-    "changelog": "1.7.2：1）视频源扩充到 40 个：新增牛牛资源、丫丫资源、樱花资源、JACloud 资源 4 个独立可用采集源，另加金鹰线路2、稀饭备用、厂长备用、速播备用2、极速云备用、量子备用3 六个备用线路；老用户端按种子号自动合并追加，无需手动添加；2）音乐新增「Meting · 整曲备用通道」（injahow 镜像，实测直接返回整曲音频流），主通道失效时可自动接上整曲而不是 30 秒试听。"
+    "changelog": "1.7.3：1）视频解析粘贴多条链接会自动换行：连贴成一串也能按链接逐条拆开，顺手去掉短链后面粘的分享文案数字，只有纯域名没有视频路径的链接会自动跳过、不占 30 条额度；2）视频号解析登录统一为腾讯元宝，去掉「视频号手机登录说明」等其它登录入口，登录一次长期有效，设置里保留清除登录。"
 }
