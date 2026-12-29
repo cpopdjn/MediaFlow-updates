@@ -1,0 +1,78 @@
+name: tidy-173
+on:
+  push:
+    paths: [".github/workflows/tidy-173.yml"]
+permissions:
+  contents: write
+jobs:
+  tidy:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tidy repo and merge release
+        run: |
+          set -e
+          python3 - << 'PY'
+          import json
+          v=json.load(open("version.json",encoding="utf-8-sig")); assert v["versionName"]=="1.7.3",v
+          w=json.load(open("win/version.json",encoding="utf-8-sig")); assert w["versionName"]=="1.6.28",w
+          PY
+          mkdir -p /tmp/winassets
+          gh release download v1.6.30 --pattern "MediaFlow-Setup-1.6.28.exe" --pattern "MediaFlow-Portable-1.6.28.exe" --dir /tmp/winassets
+          ls -lh /tmp/winassets MediaFlow-1.7.3.apk
+          cat > /tmp/notes.md << 'EOF'
+          ## 流·影（声幕·Aria）安卓 1.7.3 + Windows 1.6.28
+          ### 安卓手机版 1.7.3
+          1）「视频号解析登录」统一为腾讯元宝，去掉「视频号手机登录说明」；2）播放页弹幕「弹」自动换行，弹幕大小/透明度/行数设置即时生效；3）音乐频道 13 个分类源标签自动换行。
+          下载下方 MediaFlow-1.7.3.apk 安装即可，覆盖安装保留数据。
+          ### Windows 电脑版 1.6.28
+          1.6.28：更名「流·影」并启用全新图标。
+          下载下方 MediaFlow-Setup-1.6.28.exe 安装，或 MediaFlow-Portable-1.6.28.exe 便携版。
+          EOF
+          if gh release view v1.7.3 >/dev/null 2>&1; then echo exists; else gh release create v1.7.3 --title "流·影 安卓 1.7.3 / Windows 1.6.28" --notes-file /tmp/notes.md --latest MediaFlow-1.7.3.apk /tmp/winassets/MediaFlow-Setup-1.6.28.exe /tmp/winassets/MediaFlow-Portable-1.6.28.exe; fi
+          git mv MediaFlow-1.6.30.apk "历史安装包/android/MediaFlow-1.6.30.apk"
+          git mv MediaFlow-1.7.0.apk "历史安装包/android/MediaFlow-1.7.0.apk"
+          git mv MediaFlow-1.7.1.apk "历史安装包/android/MediaFlow-1.7.1.apk"
+          git mv MediaFlow-1.7.2.apk "历史安装包/android/MediaFlow-1.7.2.apk"
+          python3 - << 'PY'
+          import os,re,json
+          s=open("README.md",encoding="utf-8").read()
+          s=s.replace("releases/download/android-v1.7.3/MediaFlow-1.7.3.apk","releases/download/v1.7.3/MediaFlow-1.7.3.apk")
+          s=s.replace("releases/download/v1.6.30/MediaFlow-Setup-1.6.28.exe","releases/download/v1.7.3/MediaFlow-Setup-1.6.28.exe")
+          s=s.replace("releases/download/v1.6.30/MediaFlow-Portable-1.6.28.exe","releases/download/v1.7.3/MediaFlow-Portable-1.6.28.exe")
+          s=s.replace("| `MediaFlow-1.7.3.apk` | 当前线上最新的安卓安装包（手机 App 自动更新直接读取此文件） |\n| `MediaFlow-1.7.2.apk` / `MediaFlow-1.7.1.apk` / `MediaFlow-1.7.0.apk` / `MediaFlow-1.6.30.apk` | 上一版与更早版本，按约定保留在根目录用于回退，不删除 |","| `MediaFlow-1.7.3.apk` | 当前线上最新的安卓安装包（根目录只保留最新版） |\n| `历史安装包/android/MediaFlow-1.7.2.apk` | Android 历史版本（已归档） |\n| `历史安装包/android/MediaFlow-1.7.1.apk` | Android 历史版本（已归档） |\n| `历史安装包/android/MediaFlow-1.7.0.apk` | Android 历史版本（已归档） |\n| `历史安装包/android/MediaFlow-1.6.30.apk` | Android 历史版本（已归档） |")
+          assert "android-v" not in s and "releases/download/v1.6.30" not in s and "releases/download/v1.7.3/MediaFlow-1.7.3.apk" in s
+          open("README.md","w",encoding="utf-8").write(s)
+          v=json.load(open("version.json",encoding="utf-8-sig"))
+          v["url"]="https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.7.3/MediaFlow-1.7.3.apk"
+          open("version.json","w",encoding="utf-8").write(json.dumps(v,ensure_ascii=False,indent=2)+"\n")
+          w=json.load(open("win/version.json",encoding="utf-8-sig"))
+          w["url"]="https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.7.3/MediaFlow-Setup-1.6.28.exe"
+          w["portableUrl"]="https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.7.3/MediaFlow-Portable-1.6.28.exe"
+          open("win/version.json","w",encoding="utf-8").write(json.dumps(w,ensure_ascii=False,indent=2)+"\n")
+          c=open("CHANGELOG.md",encoding="utf-8").read()
+          c=c.replace("\n# 更新记录（CHANGELOG）\n\n## 安卓 1.6.30","\n## 安卓 1.6.30")
+          if not c.startswith("# 更新记录"): c="# 更新记录（CHANGELOG）\n\n"+c
+          if "安卓 1.7.0" not in c:
+              c=c.replace("## 安卓 1.6.30","## 安卓 1.7.0 (157) — 2026-12-30\n\n- 解析器最小加固、元宝登录引导、QQ 与酷我 320k 音乐通道、动漫分类修复。\n\n## 安卓 1.6.30",1)
+          open("CHANGELOG.md","w",encoding="utf-8").write(c)
+          d="历史安装包/android"; files=[f for f in os.listdir(d) if f.endswith(".apk")]
+          def key(f):
+              m=re.search(r"(\d+)\.(\d+)\.(\d+)",f); return tuple(int(x) for x in m.groups()) if m else (0,0,0)
+          files.sort(key=key); total=sum(os.path.getsize(os.path.join(d,f)) for f in files)
+          lines=[f"# 历史安卓 APK 清单\n\n共 {len(files)} 个，约 {total/1048576:.1f} MiB。\n\n| 文件 | 体积 |\n| --- | ---: |"]
+          for f in files: lines.append(f"| `{f}` | {os.path.getsize(os.path.join(d,f))/1048576:.2f} MiB |")
+          open(os.path.join(d,"INDEX.md"),"w",encoding="utf-8").write("\n".join(lines)+"\n")
+          PY
+          rm .github/workflows/tidy-173.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore: archive old APKs, sync docs, combined v1.7.3 release"
+          git push
+          gh release delete android-v1.7.3 --yes --cleanup-tag || true
+          gh release delete android-v1.7.2 --yes --cleanup-tag || true
+          gh release delete v1.6.30 --yes --cleanup-tag || true
+          gh release view v1.7.3
