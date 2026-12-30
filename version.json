@@ -1,10 +1,10 @@
 {
-  "versionCode": 163,
-  "versionName": "1.7.6",
-  "url": "https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.7.6/MediaFlow-1.7.6.apk",
-  "size": 3505718,
-  "md5": "8a9d02f3f3e3e2c27c94fef2a2924571",
+  "versionCode": 168,
+  "versionName": "1.7.11",
+  "url": "https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.7.11/MediaFlow-1.7.11.apk",
+  "size": 3513910,
+  "md5": "99933111571cc5f329a9e13966f483d9",
   "downloadReferer": "https://github.com/",
   "force": false,
-  "changelog": "1.7.6：1）抖音只输出原视频直链：去掉「最高画质」择优——那一档按体积比较会挑到带平台角标的版本，这正是下载下来有水印的原因；现在直接输出分享页原始地址，换到播放通道并把 logo_name 角标参数剥掉；2）解析结果只有一条「原视频直链」，不再比拼码率和体积，实况作品的「实况动态视频」照旧保留；3）解析仍是单一路径，不请求任何第三方接口。"
+  "changelog": "1.7.11：1）搜索改为全源流式——64 条采集源除「最大资源」外 63 条全部真实参与请求，先返回的先上屏，未返回的用扫光骨架屏占位，不再整页干等聚合；2）修复同名不同作品被合并成一部：电影解说、加更版、剧场版等衍生版本独立成卡，动漫/综艺/剧集/电影等跨类型不再互并，零宽空格导致同一部片拆成两张的问题一并修掉；3）包含抖音原视频直链（剥离 logo_name 角标）与 B 站音乐搜索接口修复。"
 }
