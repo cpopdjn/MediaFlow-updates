@@ -1,10 +1,10 @@
 {
-  "version": "1.6.28",
-  "versionName": "1.6.28",
-  "url": "https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.7.3/MediaFlow-Setup-1.6.28.exe",
-  "portableUrl": "https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.7.3/MediaFlow-Portable-1.6.28.exe",
-  "size": 84073177,
-  "sha256": "fc4c2a506bd6002ce2b108a3d7dfd3c8ac7fb10f8eaa0fa6dc50e31afc3e31db",
+  "version": "1.7.11",
+  "versionName": "1.7.11",
+  "url": "https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.7.11/MediaFlow-Setup-1.7.11.exe",
+  "portableUrl": "https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.7.11/MediaFlow-Portable-1.7.11.exe",
+  "size": 84086688,
+  "sha256": "93dfffeff3472202abbcf3eeaf5089dc63fd2c105cd55a65da2561fbe06e48b4",
   "force": false,
-  "changelog": "1.6.28：更名「流·影」并启用全新图标；底栏源名直达选源列表、当前源标记与跨源切换修复，与手机端同步适配"
+  "changelog": "1.7.11：安卓 1.7.11 全量同步到 Windows 端并做电脑适配（64 视频源流式搜索、12 音乐源、抖音解析升级、播放器交互修复）；修复电脑端场景感知下底部导航跑位"
 }
