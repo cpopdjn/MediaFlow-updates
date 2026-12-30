@@ -7,7 +7,7 @@
 ## 📥 最新版本
 
 - **安卓手机版 1.7.11**：[点击下载 MediaFlow-1.7.11.apk](https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.7.11/MediaFlow-1.7.11.apk)（备用直链：[Pages 国内下载通道](https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.7.11.apk)）
-- **Windows 电脑版 1.6.28**：[点击下载安装版 MediaFlow-Setup-1.6.28.exe（推荐）](https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.7.3/MediaFlow-Setup-1.6.28.exe) / [便携免安装版 MediaFlow-Portable-1.6.28.exe](https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.7.3/MediaFlow-Portable-1.6.28.exe)
+- **Windows 电脑版 1.7.11**：[点击下载安装版 MediaFlow-Setup-1.7.11.exe（推荐）](https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.7.11/MediaFlow-Setup-1.7.11.exe) / [便携免安装版 MediaFlow-Portable-1.7.11.exe](https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.7.11/MediaFlow-Portable-1.7.11.exe)
 
 覆盖安装保留数据；App 内也可检查更新。
 
