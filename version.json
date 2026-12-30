@@ -1,10 +1,10 @@
 {
-  "versionCode": 162,
-  "versionName": "1.7.5",
-  "url": "https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.7.5/MediaFlow-1.7.5.apk",
+  "versionCode": 163,
+  "versionName": "1.7.6",
+  "url": "https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.7.6/MediaFlow-1.7.6.apk",
   "size": 3505718,
-  "md5": "0aab4489f7456815cb9b93125d7d13e2",
+  "md5": "8a9d02f3f3e3e2c27c94fef2a2924571",
   "downloadReferer": "https://github.com/",
   "force": false,
-  "changelog": "1.7.5：1）抖音解析回到原来的单一路径：只走分享页取一条直链，去掉第三方多路通道和「无水印原片/官方通道」两档路线，解析更快、失败更少；2）保留一项必要处理——把播放地址里的 logo_name 参数剥掉，抖音是按这个参数把「抖音」角标烧进画面的，只把 playwm 换成 play 并不够；3）画质仍按原逻辑自动优选最高码率，只有一档「最高画质直链」。"
+  "changelog": "1.7.6：1）抖音只输出原视频直链：去掉「最高画质」择优——那一档按体积比较会挑到带平台角标的版本，这正是下载下来有水印的原因；现在直接输出分享页原始地址，换到播放通道并把 logo_name 角标参数剥掉；2）解析结果只有一条「原视频直链」，不再比拼码率和体积，实况作品的「实况动态视频」照旧保留；3）解析仍是单一路径，不请求任何第三方接口。"
 }
