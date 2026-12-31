@@ -1,10 +1,10 @@
 {
-  "versionCode": 168,
-  "versionName": "1.7.11",
-  "url": "https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.7.11/MediaFlow-1.7.11.apk",
-  "size": 3513910,
-  "md5": "99933111571cc5f329a9e13966f483d9",
+  "versionCode": 169,
+  "versionName": "1.7.12",
+  "url": "https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.7.12/MediaFlow-1.7.12.apk",
+  "size": 3739190,
+  "md5": "c8bad762922ffd4c083d4ea9a047764d",
   "downloadReferer": "https://github.com/",
   "force": false,
-  "changelog": "1.7.11：1）搜索改为全源流式——64 条采集源除「最大资源」外 63 条全部真实参与请求，先返回的先上屏，未返回的用扫光骨架屏占位，不再整页干等聚合；2）修复同名不同作品被合并成一部：电影解说、加更版、剧场版等衍生版本独立成卡，动漫/综艺/剧集/电影等跨类型不再互并，零宽空格导致同一部片拆成两张的问题一并修掉；3）包含抖音原视频直链（剥离 logo_name 角标）与 B 站音乐搜索接口修复。"
+  "changelog": "1.7.12：1）删除下拉刷新里多一条腿的猫图（q05 姿态），保留刷新手势与文字提示；2）播放记录严格用上次观看的那个播放源继续播放（源、影片ID、线路、集地址同步一致，手动换源后跟着更新，不再跳到当前详情残留源或自动跨站换源）；3）我的追剧严格按加入追剧时的源显示进度、进入详情和继续播放。"
 }
