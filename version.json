@@ -1,10 +1,10 @@
 {
-  "versionCode": 169,
-  "versionName": "1.7.12",
-  "url": "https://github.com/cpopdjn/MediaFlow-updates/releases/download/v1.7.12/MediaFlow-1.7.12.apk",
-  "size": 3739190,
-  "md5": "c8bad762922ffd4c083d4ea9a047764d",
+  "versionCode": 170,
+  "versionName": "1.7.13",
+  "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.7.13.apk",
+  "size": 3743286,
+  "md5": "dfc12f9e6d8119c87d5bd56a4b491175",
   "downloadReferer": "https://github.com/",
   "force": false,
-  "changelog": "1.7.12：1）删除下拉刷新里多一条腿的猫图（q05 姿态），保留刷新手势与文字提示；2）播放记录严格用上次观看的那个播放源继续播放（源、影片ID、线路、集地址同步一致，手动换源后跟着更新，不再跳到当前详情残留源或自动跨站换源）；3）我的追剧严格按加入追剧时的源显示进度、进入详情和继续播放。"
+  "changelog": "1.7.13：1）起播挑源更快：单条探测超时从1.8秒降到1.2秒且不再自动重试，挑源总预算从4.2秒缩到3.5秒，少干等；2）挑源打分改为响应快优先，减少选到慢源；3）带签名/时效参数的地址缓存由30分钟缩到5分钟，降低切集复用过期地址失败；4）补上 /play/ 随机串形式播放页的识别，先还原再播。"
 }
