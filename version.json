@@ -1,10 +1,10 @@
 {
-  "versionCode": 170,
-  "versionName": "1.7.13",
-  "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.7.13.apk",
+  "versionCode": 171,
+  "versionName": "1.7.14",
+  "url": "https://cpopdjn.github.io/MediaFlow-updates/MediaFlow-1.7.14.apk",
   "size": 3743286,
-  "md5": "dfc12f9e6d8119c87d5bd56a4b491175",
+  "md5": "4d617a36d54c0a2ddc8c844f3644fa68",
   "downloadReferer": "https://github.com/",
   "force": false,
-  "changelog": "1.7.13：1）起播挑源更快：单条探测超时从1.8秒降到1.2秒且不再自动重试，挑源总预算从4.2秒缩到3.5秒，少干等；2）挑源打分改为响应快优先，减少选到慢源；3）带签名/时效参数的地址缓存由30分钟缩到5分钟，降低切集复用过期地址失败；4）补上 /play/ 随机串形式播放页的识别，先还原再播。"
+  "changelog": "1.7.14：1）修正上一版提速过头的问题：单条源探测超时从1.2秒放宽到1.6秒，并给探测加了64KB读取上限，避免把能播的稍慢源误判成坏源；2）起播挑源预算从3.5秒放宽到4秒，慢一点但能出画面的源也能参与排序；3）修掉一个老毛病：解析器兜底规则会把页面里的 hls.js 这类脚本地址当成视频地址，命中就必然黑屏，现已排除；4）/play/ 随机串形式的播放页现在也会触发原生挑源，不再干等。"
 }
